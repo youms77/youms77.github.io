@@ -7,17 +7,26 @@
       "en": "ISSEA Data Management"
     },
     "summary": {
-      "fr": "Plateforme statistique sans code, des données brutes au modèle interprété.",
+      "fr": "Plateforme d'analyse statistique sans programmation : préparation des données, analyse factorielle et 44 modèles.",
       "en": "No-code statistics platform, from raw data to an interpreted model."
     },
     "description": {
       "fr": [
-        "Comment aller d'un fichier brut à un modèle interprété sans programmer ? La plateforme propose le nettoyage des données, la description univariée et bivariée et trois méthodes d'analyse factorielle.",
-        "Elle offre 44 modèles de régression, de classification, de partitionnement et de familles spécialisées, avec un assistant qui commente les résultats en français ou en anglais."
+        "ISSEA Data Management couvre l'ensemble d'une analyse statistique, de l'importation du fichier à l'interprétation du modèle, sans programmation. Elle s'adresse aux étudiants, aux chercheurs et aux analystes.",
+        "L'interface, développée avec React, s'appuie sur un serveur Python (FastAPI). Un assistant commente les résultats en français ou en anglais."
       ],
       "en": [
         "How can one get from a raw file to an interpreted model without programming? The platform offers data cleaning, univariate and bivariate description and three factor analysis methods.",
         "It provides 44 models across regression, classification, clustering and specialised families, with an assistant that explains the results in French or English."
+      ]
+    },
+    "features": {
+      "fr": [
+        "Préparation des données en dix étapes : importation, typage, recodage, discrétisation, valeurs manquantes, valeurs aberrantes, exportation",
+        "Description univariée et bivariée, avec les tests adaptés à chaque type de variable",
+        "ACP, AFC et ACM, avec contrôle préalable des conditions d'application",
+        "44 modèles de régression, de classification, de partitionnement, de survie et de règles d'association",
+        "Prédiction et exportation des résultats"
       ]
     },
     "methods": [
@@ -63,17 +72,28 @@
       "en": "ISSEA GeoSpatial Analytics"
     },
     "summary": {
-      "fr": "Plateforme de science des données spatiales sans code.",
+      "fr": "Plateforme d'analyse spatiale en neuf modules, de l'importation des données au rapport.",
       "en": "No-code spatial data science platform."
     },
     "description": {
       "fr": [
-        "Comment mener une étude spatiale complète sans écrire de code, en comprenant chaque choix méthodologique ? La plateforme enchaîne neuf modules, de l'importation au rapport.",
-        "Elle couvre la cartographie thématique, l'autocorrélation spatiale, l'économétrie spatiale et l'apprentissage automatique spatial, avec des garde-fous contre les erreurs courantes."
+        "ISSEA GeoSpatial Analytics permet de conduire une étude spatiale complète sans programmation, à partir de couches de polygones et de tableaux d'indicateurs. L'interface, développée avec React, s'appuie sur un serveur de calcul en R (plumber).",
+        "La plateforme intègre des contrôles méthodologiques : signalement des cartes choroplèthes construites sur des effectifs bruts, enregistrement du choix de la matrice de voisinage, interprétation des modèles SAR et SDM par leurs effets directs et indirects, validation croisée spatiale pour les modèles prédictifs."
       ],
       "en": [
         "How can a complete spatial study be run without writing code, while understanding every methodological choice? The platform chains nine modules, from import to report.",
         "It covers thematic mapping, spatial autocorrelation, spatial econometrics and spatial machine learning, with guardrails against common mistakes."
+      ]
+    },
+    "features": {
+      "fr": [
+        "Importation, préparation et description des données",
+        "Cartographie thématique",
+        "Matrices de voisinage",
+        "Autocorrélation spatiale globale et locale",
+        "Économétrie spatiale",
+        "Apprentissage automatique spatial",
+        "Rapport d'analyse"
       ]
     },
     "methods": [
@@ -118,17 +138,28 @@
       "en": "ISSEA Time Series Studio"
     },
     "summary": {
-      "fr": "Plateforme guidée d'analyse et de prévision de séries temporelles.",
+      "fr": "Plateforme d'analyse et de prévision de séries temporelles, organisée en neuf étapes.",
       "en": "Guided platform for time series analysis and forecasting."
     },
     "description": {
       "fr": [
-        "Comment apprendre à analyser une série temporelle sans sauter d'étape ? La plateforme guide l'utilisateur à travers un parcours ordonné de 9 étapes, où chaque étape s'appuie sur les conclusions des précédentes.",
-        "À chaque étape, elle résume, justifie la méthode et pose des questions, puis produit un rapport qui note aussi les limites de l'analyse."
+        "ISSEA Time Series Studio accompagne l'analyse d'une série temporelle en neuf étapes ordonnées, de l'importation au rapport. Les diagnostics et les décisions de chaque étape sont conservés et orientent les suivantes. L'interface, développée avec React, s'appuie sur un serveur de calcul en R (plumber).",
+        "L'échantillon de test est réservé dès l'importation et n'est utilisé que pour la comparaison finale des modèles. Le rapport, produit aux formats HTML, Word et PDF, comprend une section consacrée aux limites de l'analyse."
       ],
       "en": [
         "How can one learn to analyse a time series without skipping steps? The platform walks the user through an ordered 9-step journey in which each step builds on the conclusions of the earlier ones.",
         "At every step it summarises, justifies the method and asks questions, then produces a report that also records the limits of the analysis."
+      ]
+    },
+    "features": {
+      "fr": [
+        "Exploration et préparation de la série",
+        "Tests de stationnarité et détection des ruptures",
+        "Modèles de lissage, SARIMA, VAR, GARCH, à changement de régime et espace-état",
+        "Apprentissage automatique avec validation à origine glissante",
+        "Prévision et comparaison des modèles",
+        "Analyse dynamique : réponses impulsionnelles, causalité de Granger",
+        "Rapport d'analyse"
       ]
     },
     "methods": [
@@ -172,17 +203,27 @@
       "en": "vocab-coach"
     },
     "summary": {
-      "fr": "Application locale pour employer réellement le vocabulaire anglais appris.",
+      "fr": "Application d'apprentissage du vocabulaire anglais pour francophones, fondée sur la répétition espacée.",
       "en": "Local app to actually use the English vocabulary you learn."
     },
     "description": {
       "fr": [
-        "Comment passer des mots anglais qu'on reconnaît aux mots qu'on emploie ? L'application, gratuite et locale, est destinée aux apprenants francophones, qui y ajoutent les mots rencontrés dans leurs lectures et leurs cours.",
-        "Elle construit une fiche d'usage, programme des révisions espacées, fait produire des phrases et garde la trace des erreurs récurrentes."
+        "vocab-coach aide les apprenants francophones à employer le vocabulaire anglais rencontré dans leurs lectures, leurs cours ou leur vie quotidienne. L'application est gratuite et s'exécute en local.",
+        "Pour chaque terme, elle produit une fiche d'usage, programme les révisions selon l'algorithme FSRS et propose des exercices de production écrite et orale. Les erreurs récurrentes sont enregistrées et alimentent des exercices ciblés."
       ],
       "en": [
         "How can one move from English words one recognises to words one actually uses? This free local app is for French-speaking learners, who add the words they meet in their reading and classes.",
         "It builds a usage sheet, schedules spaced reviews, makes the learner produce sentences and keeps track of recurring errors."
+      ]
+    },
+    "features": {
+      "fr": [
+        "Importation de listes de mots",
+        "Fiches d'usage : sens, collocations, exemples, erreurs fréquentes des francophones",
+        "Révisions espacées",
+        "Rédaction et expression orale corrigées",
+        "Journal des erreurs",
+        "Statistiques de progression"
       ]
     },
     "methods": [
@@ -220,21 +261,30 @@
     "id": "Enquete_Promo21_ISE",
     "type": "club-session",
     "title": {
-      "fr": "Portrait d'une promotion d'ingénieurs statisticiens économistes",
+      "fr": "Portrait de la 21e promotion d'ingénieurs statisticiens économistes de l'ISSEA",
       "en": "Portrait of a class of statistician-economists"
     },
     "summary": {
-      "fr": "Tableau de bord d'un questionnaire d'opinions, avec réponses libres traitées par NLP.",
+      "fr": "Analyse d'un questionnaire d'opinions rempli par 36 étudiants, avec traitement automatique des réponses libres.",
       "en": "Dashboard of an opinion survey, with open answers processed by NLP."
     },
     "description": {
       "fr": [
-        "Que pensent réellement les élèves d'une promotion de leur école, de leurs camarades et de leur avenir ? Le tableau de bord exploite un questionnaire soumis à la 21e promotion des Ingénieurs Statisticiens Économistes de l'ISSEA, qui compte 36 étudiants.",
-        "Les réponses libres sont traitées par des méthodes de traitement du langage, pour lire les thèmes et les profils au-delà d'un simple tableau de synthèse."
+        "Ce tableau de bord exploite un questionnaire de 15 questions soumis à la 21e promotion d'ingénieurs statisticiens économistes de l'ISSEA. Il porte sur l'école, la vie de la promotion et les projets des étudiants ; 36 personnes y ont répondu.",
+        "Les réponses libres sont analysées par des méthodes de traitement automatique du langage, qui en dégagent les thèmes, le sentiment et les profils."
       ],
       "en": [
         "What do the students of one class really think about their school, their peers and their future? The dashboard analyses a survey submitted to the 21st class of statistician-economist engineers at ISSEA, a class of 36 students.",
         "Open answers are processed with natural language processing, so that themes and profiles can be read beyond a simple summary table."
+      ]
+    },
+    "features": {
+      "fr": [
+        "Portrait de la promotion et traits de personnalité",
+        "Analyse par question",
+        "Thèmes et réseau de cooccurrences",
+        "Profils",
+        "Corrélations de Spearman"
       ]
     },
     "methods": [
@@ -272,21 +322,31 @@
     "id": "cameroon-business-climate",
     "type": "club-session",
     "title": {
-      "fr": "Observatoire WBES Cameroun",
+      "fr": "Climat des affaires au Cameroun en 2024",
       "en": "Cameroon WBES Observatory"
     },
     "summary": {
-      "fr": "Lire une enquête auprès des établissements du Cameroun, de l'échantillon à la population cible.",
+      "fr": "Indicateurs pondérés sur les établissements du secteur privé formel, à partir de l'enquête de la Banque mondiale.",
       "en": "Reading a Cameroon enterprise survey, from the sample to the target population."
     },
     "description": {
       "fr": [
-        "Que dit l'enquête de la Banque mondiale auprès des établissements (WBES) sur le climat des affaires au Cameroun en 2024 ? L'observatoire explique comment passer de l'échantillon à la population cible à l'aide des poids de sondage.",
-        "Les résultats portent sur les établissements du secteur privé formel couverts par l'enquête, et non sur toutes les entreprises du pays. Aucune microdonnée n'est publiée."
+        "Cet observatoire présente les résultats de l'enquête de la Banque mondiale auprès des établissements (WBES) menée au Cameroun en 2024. Les estimations portent sur les établissements du secteur privé formel couverts par l'enquête et tiennent compte des poids de sondage.",
+        "Pour chaque indicateur, l'interface distingue le résultat observé dans l'échantillon de l'estimation pour la population cible."
       ],
       "en": [
         "What does the World Bank Enterprise Survey (WBES) say about the business climate in Cameroon in 2024? The observatory explains how to move from the sample to the target population using survey weights.",
         "Results refer to formal private sector establishments covered by the survey, not to every firm in the country. No microdata are published."
+      ]
+    },
+    "features": {
+      "fr": [
+        "Profil et structure des établissements",
+        "Infrastructures et accès aux services",
+        "Financement et accès au crédit",
+        "Recherche par variable",
+        "Carte des quatre zones de sondage",
+        "Méthodologie des estimations"
       ]
     },
     "methods": [
@@ -324,21 +384,33 @@
     "id": "cameroon-economic-outlook",
     "type": "club-session",
     "title": {
-      "fr": "Conjoncture Cameroun",
+      "fr": "Conjoncture économique du Cameroun",
       "en": "Cameroon Economic Outlook"
     },
     "summary": {
-      "fr": "La conjoncture camerounaise tirée des notes officielles, avec chaque chiffre rattaché à son document.",
+      "fr": "Tableau de bord trimestriel construit à partir des notes de conjoncture officielles, avec la source de chaque chiffre.",
       "en": "Cameroon's economic situation drawn from official notes, each figure traced to its document."
     },
     "description": {
       "fr": [
-        "Comment rendre lisibles les notes de conjoncture publiées en PDF sur le Cameroun ? Le projet transforme les publications de la DGB, de l'INS et de la BEAC en observations chiffrées rattachées à un document, une page et un extrait.",
-        "Le tableau de bord les présente par grands thèmes de l'analyse conjoncturelle et permet de remonter de chaque chiffre à sa source."
+        "Ce tableau de bord rassemble les indicateurs conjoncturels du Cameroun publiés au format PDF par la Direction générale du Budget (DGB), l'Institut national de la statistique (INS) et la Banque des États de l'Afrique centrale (BEAC). Une chaîne de traitement en Python extrait les chiffres et les rattache au document, à la page et à l'extrait d'origine.",
+        "Les indicateurs sont présentés par trimestre et par thème. L'interface est disponible en français et en anglais."
       ],
       "en": [
         "How can economic outlook notes published as PDF files about Cameroon be made readable? The project turns publications from the DGB, the INS and the BEAC into figures tied to a document, a page and an excerpt.",
         "The dashboard presents them by the main themes of short-term economic analysis and lets readers trace each figure back to its source."
+      ]
+    },
+    "features": {
+      "fr": [
+        "Vue d'ensemble de la période",
+        "Environnement international",
+        "Activité, production et demande",
+        "Prix et inflation",
+        "Échanges extérieurs",
+        "Finances publiques",
+        "Monnaie et crédit",
+        "Consultation des notes et de la source de chaque chiffre"
       ]
     },
     "methods": [
@@ -377,21 +449,31 @@
     "id": "cameroon-migration",
     "type": "club-session",
     "title": {
-      "fr": "Les migrations en chiffres, de la planète au Cameroun",
+      "fr": "Migrations internationales, du monde au Cameroun",
       "en": "Migration in figures, from the world to Cameroon"
     },
     "summary": {
-      "fr": "Tableau de bord hors ligne sur les migrations, de la planète au Cameroun.",
+      "fr": "304 millions de personnes vivaient hors de leur pays de naissance en 2024, soit 3,72 % de la population mondiale.",
       "en": "Offline dashboard on migration, from the world to Cameroon."
     },
     "description": {
       "fr": [
-        "Comment lire et vérifier des statistiques sur les migrations ? Le tableau de bord distingue stocks, flux et taux et parcourt six questions : la planète, les études, la fuite, le Cameroun, les routes dangereuses et la fuite des cerveaux.",
-        "Les chiffres viennent d'organismes cités (ONU, UNESCO, HCR, OIM, OCDE, OMS). Chaque page propose une présentation, un planisphère et un globe."
+        "Ce tableau de bord présente les migrations internationales à partir des données de l'ONU, de l'UNESCO, du HCR, de l'OIM, de l'OCDE et de l'OMS. Il distingue les stocks, les flux et les taux, trois mesures souvent confondues.",
+        "Les données sont organisées en six thèmes. Chacun comprend une présentation, un planisphère des flux et un globe interactif."
       ],
       "en": [
         "How should migration statistics be read and checked? The dashboard separates stocks, flows and rates and works through six questions: the world, studying abroad, fleeing, Cameroon, dangerous routes and the brain drain.",
         "Figures come from cited organisations (UN, UNESCO, UNHCR, IOM, OECD, WHO). Each page offers a presentation, a flat world map and a globe."
+      ]
+    },
+    "features": {
+      "fr": [
+        "Population migrante dans le monde",
+        "Mobilité étudiante",
+        "Réfugiés",
+        "Immigration et émigration du Cameroun",
+        "Morts et disparus sur les routes migratoires",
+        "Émigration des médecins et des infirmiers"
       ]
     },
     "methods": [
@@ -429,16 +511,16 @@
     "id": "datatech-kickoff",
     "type": "club-session",
     "title": {
-      "fr": "Club DataTech ISSEA : séance de lancement 2026-2027",
+      "fr": "Séance de lancement 2026-2027 du Club DataTech",
       "en": "ISSEA DataTech Club: 2026-2027 kickoff session"
     },
     "summary": {
-      "fr": "Présentation de lancement du Club DataTech de l'ISSEA pour 2026-2027.",
+      "fr": "Présentation des objectifs et des activités du club de data science de l'ISSEA.",
       "en": "Kickoff presentation of the ISSEA DataTech Club for 2026-2027."
     },
     "description": {
       "fr": [
-        "Cette présentation ouvre l'année 2026-2027 du Club DataTech de l'ISSEA, à Yaoundé. Le club veut montrer comment la data science et l'intelligence artificielle apportent des solutions numériques aux problèmes des statisticiens."
+        "Cette présentation ouvre l'année 2026-2027 du Club DataTech de l'ISSEA, à Yaoundé. Elle expose les objectifs du club, consacré aux applications de la data science et de l'intelligence artificielle dans le travail des statisticiens."
       ],
       "en": [
         "This presentation opens the 2026-2027 year of the ISSEA DataTech Club in Yaoundé. The club sets out to show how data science and artificial intelligence bring digital solutions to the problems statisticians face."
@@ -477,17 +559,29 @@
       "en": "Global Economic Intelligence"
     },
     "summary": {
-      "fr": "L'économie mondiale pays par pays : croissance, IA, commerce, dette, emploi, climat.",
+      "fr": "Tableau de bord de l'économie mondiale par pays : croissance, commerce, dette, emploi, population et climat.",
       "en": "The world economy country by country: growth, AI, trade, debt, work and climate."
     },
     "description": {
       "fr": [
-        "Comment l'économie mondiale évolue-t-elle, pays par pays ? Ce tableau de bord couvre la croissance, l'intelligence artificielle, le commerce et l'investissement, la dette et les réserves, les prix et la monnaie, l'emploi, la pauvreté et les inégalités, la population et la santé, l'énergie et le climat.",
-        "Il permet de consulter le profil d'un pays et de comparer des pays, avec une page consacrée aux données et à la méthode."
+        "Ce tableau de bord présente l'économie mondiale par pays et par groupe de pays. Une chaîne de traitement en R prépare les indicateurs, affichés sous forme de cartes, de classements et de profils.",
+        "L'interface est disponible en français et en anglais. Une page décrit les données et la méthode."
       ],
       "en": [
         "How is the world economy changing, country by country? This dashboard covers growth, artificial intelligence, trade and investment, debt and reserves, prices and money, employment, poverty and inequality, population and health, energy and climate.",
         "Readers can open a country profile and compare countries, and a page documents the data and the method."
+      ]
+    },
+    "features": {
+      "fr": [
+        "Croissance et intelligence artificielle",
+        "Commerce et investissement",
+        "Dette et réserves",
+        "Prix et monnaie",
+        "Emploi, pauvreté et inégalités",
+        "Population et santé",
+        "Énergie et climat",
+        "Profil d'un pays et comparaison entre pays"
       ]
     },
     "methods": [
@@ -526,21 +620,29 @@
     "id": "globe-surmortalite-covid",
     "type": "club-session",
     "title": {
-      "fr": "Globe de la surmortalité Covid-19",
+      "fr": "Globe de la surmortalité liée au Covid-19",
       "en": "Globe of Covid-19 excess mortality"
     },
     "summary": {
-      "fr": "Globe et planisphère interactifs de la surmortalité Covid-19.",
+      "fr": "Globe et planisphère interactifs de la surmortalité estimée dans 164 pays, avec mesure de l'autocorrélation spatiale.",
       "en": "Interactive globe and world map of Covid-19 excess mortality."
     },
     "description": {
       "fr": [
-        "Où la surmortalité liée au Covid-19 a-t-elle été la plus forte, et ressemble-t-elle à celle des pays voisins ? La page montre, pour 164 pays, la surmortalité estimée, son rapport aux décès déclarés et les cas déclarés.",
-        "On peut choisir la matrice de voisinage, lire l'indice de Moran global correspondant et cliquer sur un pays pour voir sa fiche. Elle sert à comprendre ce qu'est l'autocorrélation spatiale."
+        "Cette application représente, pour 164 pays, la surmortalité estimée pour 100 000 habitants, son rapport aux décès déclarés et le cumul des cas déclarés au 31 août 2022. Elle a été réalisée pour une séance du Club DataTech consacrée à la statistique spatiale.",
+        "L'utilisateur choisit la matrice de voisinage et lit l'indice de Moran correspondant, ce qui montre l'influence de la définition du voisinage sur la mesure de l'autocorrélation spatiale."
       ],
       "en": [
         "Where was Covid-19 excess mortality highest, and does it resemble that of neighbouring countries? For 164 countries the page shows estimated excess mortality, its ratio to declared deaths and declared cases.",
         "Users can choose the neighbourhood matrix, read the matching global Moran's I and click a country to see its profile. It is a way to understand spatial autocorrelation."
+      ]
+    },
+    "features": {
+      "fr": [
+        "Globe et planisphère interactifs",
+        "Choix du voisinage : contiguïté, plus proches voisins, distance, liaisons aériennes ou déplacements estimés",
+        "Indice de Moran global",
+        "Fiche de chaque pays et de ses voisins"
       ]
     },
     "methods": [
@@ -582,13 +684,13 @@
       "en": "Classifying quotes by topic"
     },
     "summary": {
-      "fr": "Collecte de citations avec Selenium et classification par thème avec TF-IDF.",
+      "fr": "Collecte automatisée de 100 citations et prédiction de leur thème à partir du texte.",
       "en": "Quotes collected with Selenium and classified by topic with TF-IDF."
     },
     "description": {
       "fr": [
-        "Peut-on retrouver le thème d'une citation à partir de son texte ? Les citations sont collectées avec Selenium sur un site d'entraînement, puis représentées par TF-IDF et classées avec le Bayes naïf et la régression logistique.",
-        "Le corpus compte 100 citations et la régression logistique est le modèle retenu. L'échantillon est petit : les performances sont à lire avec prudence."
+        "Ce projet couvre une chaîne complète de fouille de textes : collecte de citations avec Selenium sur un site d'entraînement, représentation des textes par TF-IDF, puis classification par thème avec le classifieur bayésien naïf et la régression logistique.",
+        "La régression logistique est le modèle retenu. Avec 100 citations, l'échantillon est trop petit pour établir une différence nette entre les deux modèles."
       ],
       "en": [
         "Can the topic of a quote be recovered from its text? Quotes are collected with Selenium from a practice website, represented with TF-IDF and classified with naive Bayes and logistic regression.",
@@ -631,21 +733,30 @@
     "id": "web-mining-imdb-issea",
     "type": "club-session",
     "title": {
-      "fr": "Critiques IMDB : thèmes et sentiment",
+      "fr": "Thèmes et sentiment des critiques de films IMDb",
       "en": "IMDB reviews: topics and sentiment"
     },
     "summary": {
-      "fr": "Thèmes et sentiment des critiques IMDB, avec une application Streamlit.",
+      "fr": "Le modèle retenu classe correctement 92,05 % des 9 915 critiques de l'échantillon de test.",
       "en": "Topics and sentiment of IMDB reviews, with a Streamlit app."
     },
     "description": {
       "fr": [
-        "Quels thèmes reviennent dans les critiques favorables ou défavorables, et peut-on prédire le sentiment d'une nouvelle critique ? Le projet modélise les thèmes et classe les critiques de films IMDB, puis présente le tout dans une application Streamlit.",
-        "Le modèle retenu, un SVM linéaire calibré, atteint 92,05 % d'exactitude sur les 9 915 critiques de test, utilisées une seule fois."
+        "Ce projet de fouille de textes identifie les thèmes récurrents des critiques de films IMDb et prédit leur sentiment, favorable ou défavorable. Les thèmes sont extraits par factorisation matricielle non négative (NMF) et comparés à ceux des modèles LDA et BERTopic.",
+        "Un SVM linéaire calibré classe correctement 92,05 % des 9 915 critiques de test. Les résultats sont présentés dans une application Streamlit, qui analyse aussi une nouvelle critique et signale les cas incertains."
       ],
       "en": [
         "Which topics recur in positive and negative reviews, and can the sentiment of a new review be predicted? The project models topics and classifies IMDB film reviews, then presents everything in a Streamlit app.",
         "The selected model, a calibrated linear SVM, reaches 92.05% accuracy on the 9,915 test reviews, used only once."
+      ]
+    },
+    "features": {
+      "fr": [
+        "Analyse descriptive du corpus",
+        "Exploration des thèmes",
+        "Comparaison des performances des modèles",
+        "Analyse d'une nouvelle critique",
+        "Méthodologie et limites"
       ]
     },
     "methods": [
@@ -684,17 +795,17 @@
     "id": "barro-endogenous-growth",
     "type": "academic",
     "title": {
-      "fr": "Le modèle de croissance endogène de Barro",
+      "fr": "Modèle de croissance endogène de Barro",
       "en": "Barro's endogenous growth model"
     },
     "summary": {
-      "fr": "Le modèle de Barro (1990) et le test de la relation en cloche entre taille de l'État et croissance.",
+      "fr": "Dans les pays à haut revenu, la croissance est maximale lorsque les dépenses publiques avoisinent 16,4 % du PIB ; la relation en cloche n'apparaît pas dans les pays en développement.",
       "en": "Barro's 1990 model and a test of the hump-shaped link between government size and growth."
     },
     "description": {
       "fr": [
-        "Existe-t-il une taille de l'État qui maximise la croissance ? Le travail résout le modèle de Barro (1990), où les dépenses publiques sont productives, puis teste la relation en cloche sur une coupe transversale de pays tirée des indicateurs de la Banque mondiale, avec la croissance moyenne de 2012 à 2019.",
-        "La cloche apparaît dans les pays à haut revenu, avec un terme quadratique négatif significatif au seuil de 10 % et un point de retournement vers 16,4 % du PIB. Elle ne se matérialise pas dans les autres pays, où la relation dominante est linéaire et négative."
+        "Ce travail présente et résout le modèle de Barro (1990), dans lequel les dépenses publiques, financées par un impôt proportionnel, accroissent la productivité du capital privé. Le modèle prédit une relation en cloche entre la taille de l'État et la croissance, donc une taille optimale. Cette prédiction est testée sur une coupe transversale de pays construite à partir des indicateurs de la Banque mondiale, avec la croissance moyenne de 2012 à 2019.",
+        "La relation en cloche apparaît dans les 58 pays à haut revenu : le terme quadratique est négatif et significatif au seuil de 10 %, et le point de retournement se situe à 16,4 % du PIB (intervalle à 95 % de 10,7 à 22,2). Dans les 92 pays en développement, la relation dominante est linéaire et négative."
       ],
       "en": [
         "Is there a government size that maximises growth? The work solves Barro's 1990 model, in which public spending is productive, then tests the hump-shaped relationship on a cross-section of countries built from World Bank indicators, using average growth over 2012 to 2019.",
@@ -741,13 +852,13 @@
       "en": "Mapping agricultural production in Cameroon"
     },
     "summary": {
-      "fr": "Cartographie avec R de la production agricole des régions du Cameroun.",
+      "fr": "Le mil, le sorgho, le riz et le coton se concentrent dans le Grand Nord ; la banane, le cacao et le manioc, dans le sud du pays.",
       "en": "Mapping agricultural production across the regions of Cameroon with R."
     },
     "description": {
       "fr": [
-        "Comment la production agricole se répartit-elle entre les régions du Cameroun, et quel lien avec le climat ? Ce travail de statistique exploratoire spatiale associe des données de population, de climat et de production agricole à des cartes construites avec R.",
-        "Le mil, le sorgho, le riz et le coton viennent surtout du Grand Nord ; la banane, le cacao et le manioc sont plus présents au sud ; le maïs est cultivé partout. Les données sont des estimations administratives sur dix régions : elles décrivent la répartition des cultures sans mesurer avec précision l'effet du climat."
+        "Ce travail de statistique exploratoire spatiale décrit la répartition des principales cultures entre les dix régions du Cameroun. Il associe des données de population, de climat et de production agricole à des cartes réalisées avec R.",
+        "Le mil, le sorgho, le riz et le coton sont produits principalement dans le Grand Nord, tandis que la banane, le cacao et le manioc dominent dans le sud. Le maïs est cultivé dans toutes les régions. Certaines cultures suivent les conditions climatiques : la production d'huile de palme est la plus forte dans les régions les plus arrosées. Les données, des estimations administratives limitées à dix régions, ne permettent pas de mesurer avec précision l'effet du climat."
       ],
       "en": [
         "How is agricultural production spread across the regions of Cameroon, and how does it relate to climate? This exploratory spatial statistics study combines population, climate and crop production data with maps built in R.",
@@ -793,13 +904,13 @@
       "en": "Food production and consumption in Cameroon"
     },
     "summary": {
-      "fr": "Confrontation de la production et de la consommation alimentaires au Cameroun.",
+      "fr": "Estimation de la consommation alimentaire des ménages à partir de l'ECAM 5 et comparaison avec la production nationale pour 83 produits.",
       "en": "Comparing food production with food consumption in Cameroon."
     },
     "description": {
       "fr": [
-        "La production agricole du Cameroun couvre-t-elle la consommation alimentaire de sa population ? L'étude confronte les données de consommation de l'ECAM 5 aux données de production et calcule un taux de couverture produit par produit, sur 83 produits.",
-        "L'analyse met en évidence un déficit alimentaire important et un potentiel agricole largement sous-exploité. Elle sert à repérer les dépendances alimentaires et à discuter des politiques agricoles."
+        "Cette étude estime la consommation alimentaire annuelle des ménages camerounais à partir de la cinquième Enquête camerounaise auprès des ménages (ECAM 5), dont les quantités déclarées sont converties, annualisées puis extrapolées à l'aide des poids de sondage.",
+        "Les résultats sont comparés à la production agricole publiée par la FAO. Un taux de couverture, rapport de la production à la consommation, est calculé pour 83 produits, qui sont ensuite classés selon leur degré de dépendance aux importations."
       ],
       "en": [
         "Does Cameroon's agricultural output cover the food consumption of its population? The study sets consumption data from the ECAM 5 survey against production data and computes a coverage ratio product by product, for 83 products.",
@@ -845,13 +956,13 @@
       "en": "Household living standards and women's work in Cameroon"
     },
     "summary": {
-      "fr": "Niveau de vie des ménages et travail des femmes au Cameroun par les modèles logit multinomial et Tobit.",
+      "fr": "L'instruction et la résidence en milieu urbain sont associées à un niveau de vie et à des gains plus élevés, mais leur lien avec le temps de travail des femmes n'est pas uniforme.",
       "en": "Household living standards and women's work in Cameroon with multinomial logit and Tobit models."
     },
     "description": {
       "fr": [
-        "Qu'est-ce qui est associé au niveau de vie des ménages camerounais, puis au temps de travail et aux gains des femmes ? La première partie estime un logit multinomial sur l'ECAM 2 (2001), la seconde des modèles Tobit, de Cragg et de Heckman sur l'ECAM 4 (2014).",
-        "Le logit multinomial (pseudo-R2 de McFadden de 0,199) associe l'éducation et le milieu urbain à un niveau de vie plus élevé. Le Tobit est rejeté au profit du modèle de Cragg : la participation au travail et sa durée doivent se lire séparément. Ces résultats sont des associations, pas des effets causaux."
+        "Ce rapport applique les modèles à variable dépendante qualitative et limitée à deux enquêtes camerounaises auprès des ménages. La première partie explique le niveau de vie des ménages, en trois modalités, à partir de l'ECAM 2 (2001). La seconde étudie le temps de travail et les gains des femmes à partir de l'ECAM 4 (2014), avec les modèles de Tobit, de Cragg et de Heckman.",
+        "Le test de Brant conduit à écarter le logit ordonné au profit du logit multinomial (pseudo-R2 de McFadden de 0,199), dans lequel l'instruction et le milieu urbain sont associés à un niveau de vie plus élevé. Le modèle de Tobit est rejeté au profit de celui de Cragg : en ville, la probabilité de travailler est plus faible, mais les femmes occupées travaillent davantage d'heures. Les gains augmentent avec l'instruction, de 35 % au primaire à 360 % au supérieur par rapport aux femmes non scolarisées. Ces associations n'ont pas d'interprétation causale."
       ],
       "en": [
         "What is associated with the living standards of Cameroonian households, and then with women's working time and earnings? Part one estimates a multinomial logit on ECAM 2 (2001), part two Tobit, Cragg and Heckman models on ECAM 4 (2014).",
@@ -899,13 +1010,13 @@
       "en": "Oil price and industrial production in Cameroon"
     },
     "summary": {
-      "fr": "Effet du prix du pétrole sur la production industrielle du Cameroun, étudié par SARIMA et VAR.",
+      "fr": "Deux ans après une hausse de 10 % du prix du baril, l'effet estimé sur la production industrielle est de 0,10 % et n'est pas significatif.",
       "en": "Effect of the oil price on Cameroon's industrial production, studied with SARIMA and VAR models."
     },
     "description": {
       "fr": [
-        "Le prix du pétrole agit-il sur la production industrielle du Cameroun, à la fois producteur et consommateur de brut, et cet effet passe-t-il par les prix ou par le crédit ? La production trimestrielle de 2000 à 2021 est modélisée par un SARIMA, puis replacée de 2000 à 2020 dans un VAR à quatre variables.",
-        "Deux ans après une hausse de 10 % du baril, la production s'écarte de 0,10 % de son niveau initial (intervalle à 90 % de -0,67 à 0,92 %). Aucun effet durable ni aucune transmission par les prix ou le crédit ne sont détectés ; un effet modeste, inférieur à 2 %, ne peut toutefois pas être exclu."
+        "Ce rapport étudie l'effet du prix du pétrole sur la production industrielle du Cameroun, pays à la fois producteur et consommateur de brut, et sa transmission par les prix à la consommation et par le crédit au secteur privé. La production industrielle trimestrielle de 2000 à 2021 est modélisée par un SARIMA, puis intégrée dans un modèle VAR à quatre variables estimé sur 83 trimestres, de 2000 à 2020.",
+        "Deux ans après une hausse de 10 % du prix du baril, la production s'écarte de 0,10 % de son niveau initial, avec un intervalle à 90 % allant de -0,67 à 0,92 %. Le modèle ne détecte ni effet durable sur l'industrie, ni transmission par les prix ou par le crédit, et cette conclusion se maintient dans treize variantes. La taille de l'échantillon ne permet toutefois pas d'exclure un effet modeste, inférieur à 2 %."
       ],
       "en": [
         "Does the oil price move industrial production in Cameroon, which both produces and consumes crude, and does the effect run through consumer prices or credit? Quarterly production from 2000 to 2021 is modelled with a SARIMA, then placed in a four-variable VAR over 2000 to 2020.",
@@ -952,13 +1063,13 @@
       "en": "Spatial analysis of the spread of Covid-19"
     },
     "summary": {
-      "fr": "Autocorrélation spatiale et économétrie spatiale du Covid-19 dans le monde.",
+      "fr": "Le PIB par habitant est le facteur le plus régulièrement associé à l'incidence et à la mortalité déclarées dans 164 pays.",
       "en": "Spatial autocorrelation and spatial econometrics of Covid-19 across the world."
     },
     "description": {
       "fr": [
-        "Quels facteurs sont associés à la diffusion du Covid-19 dans le monde ? L'étude croise des données épidémiologiques, économiques et environnementales, explore l'autocorrélation spatiale puis estime des modèles d'économétrie spatiale sur 164 pays au 31 août 2022.",
-        "Un PIB par habitant supérieur de 1 % va avec une incidence déclarée supérieure d'environ 0,7 % et une mortalité déclarée supérieure de 0,3 à 0,5 %. La mortalité d'un pays ressemble aussi à celle de ses voisins. Ce sont des associations entre pays, et non des causes, fondées sur des chiffres déclarés."
+        "Cette étude recherche les facteurs associés à la diffusion du Covid-19 dans le monde. Elle croise des données épidémiologiques, économiques et environnementales, décrit l'autocorrélation spatiale de la maladie, puis estime des modèles d'économétrie spatiale sur 164 pays au 31 août 2022.",
+        "Un PIB par habitant supérieur de 1 % est associé à une incidence déclarée supérieure d'environ 0,7 % et à une mortalité déclarée supérieure de 0,3 à 0,5 %. La mortalité d'un pays est liée à celle de ses voisins, alors que la densité de population ne présente pas de lien stable. Ces associations entre pays reposent sur des chiffres déclarés, qui dépendent du dépistage et de l'enregistrement des décès."
       ],
       "en": [
         "Which factors are associated with the spread of Covid-19 across the world? The study combines epidemiological, economic and environmental data, explores spatial autocorrelation and then estimates spatial econometric models on 164 countries at 31 August 2022.",
@@ -1005,13 +1116,13 @@
       "en": "Poverty and inequality in Guinea-Bissau"
     },
     "summary": {
-      "fr": "Profil de pauvreté monétaire et multidimensionnelle en Guinée-Bissau à partir de l'EHCVM 2018.",
+      "fr": "47,8 % de la population vit sous le seuil national de pauvreté en 2018, et 79,8 % des personnes non pauvres au sens monétaire sont pauvres au sens multidimensionnel.",
       "en": "Monetary and multidimensional poverty profile of Guinea-Bissau from the 2018 EHCVM survey."
     },
     "description": {
       "fr": [
-        "Qui est pauvre en Guinée-Bissau, et la pauvreté monétaire suffit-elle à le dire ? L'étude exploite l'EHCVM 2018 (5 351 ménages) avec les inégalités de consommation, les indices de Foster-Greer-Thorbecke et la méthode d'Alkire-Foster.",
-        "En 2018, 47,8 % de la population vit sous le seuil national de pauvreté et l'indice de Gini est de 0,316. Parmi les personnes non pauvres au sens monétaire, 79,8 % restent pauvres au sens multidimensionnel : la lutte contre la pauvreté doit aussi viser l'accès aux services et aux infrastructures de base."
+        "Ce rapport établit le profil de la pauvreté et des inégalités en Guinée-Bissau à partir de l'EHCVM 2018, une enquête représentative au niveau national qui porte sur 5 351 ménages. Il combine trois approches : les inégalités de consommation, la pauvreté monétaire mesurée par les indices de Foster-Greer-Thorbecke et la pauvreté multidimensionnelle évaluée selon la méthode d'Alkire-Foster.",
+        "En 2018, 47,8 % de la population vit sous le seuil national de pauvreté et l'indice de Gini s'établit à 0,316. La pauvreté est surtout rurale et fortement liée au capital humain du chef de ménage. L'indice de pauvreté multidimensionnelle atteint 0,597, et 79,8 % des personnes non pauvres au sens monétaire sont pauvres au sens multidimensionnel. Entre 2018 et 2021, environ une personne sur trois a changé de situation, alors que le taux de pauvreté national est resté presque stable."
       ],
       "en": [
         "Who is poor in Guinea-Bissau, and is monetary poverty enough to tell? The study uses the 2018 EHCVM survey (5,351 households) with consumption inequality, Foster-Greer-Thorbecke indices and the Alkire-Foster method.",
@@ -1056,17 +1167,17 @@
     "id": "heart-attack-risk-profile",
     "type": "academic",
     "title": {
-      "fr": "Profil des personnes atteintes d'une maladie coronarienne",
+      "fr": "Facteurs associés à la maladie coronarienne",
       "en": "Profile of people developing coronary heart disease"
     },
     "summary": {
-      "fr": "Facteurs associés à la maladie coronarienne : ACM, régression logistique et analyse de survie.",
+      "fr": "Le risque moyen prédit est de 10,2 % si tous les hommes de la cohorte fument, contre 6,1 % si aucun ne fume.",
       "en": "Factors associated with coronary heart disease: MCA, logistic regression and survival analysis."
     },
     "description": {
       "fr": [
-        "Quel est le profil des hommes qui développent une maladie coronarienne ? L'étude porte sur 3 154 hommes de 39 à 59 ans de la Western Collaborative Group Study, suivis environ 8 ans et demi, avec une analyse des correspondances multiples, une régression logistique validée par bootstrap et une analyse de survie.",
-        "Le comportement de type A, le tabagisme, le cholestérol, l'âge, l'indice de masse corporelle et la pression systolique sont associés à la maladie. Le risque moyen prédit est de 10,2 pour 100 si tous fument, contre 6,1 si personne ne fume, et la discrimination du modèle reste modérée (AUC de 0,735)."
+        "Cette étude décrit le profil des individus atteints d'une maladie coronarienne à partir de la Western Collaborative Group Study, une cohorte de 3 154 hommes de 39 à 59 ans suivis environ 8 ans et demi. Une analyse des correspondances multiples précède une régression logistique validée par bootstrap et une analyse de survie.",
+        "Le comportement de type A, le tabagisme, le cholestérol, l'âge, l'indice de masse corporelle et la pression systolique sont associés à la maladie. Le risque moyen prédit est de 10,2 % si tous fument, contre 6,1 % si aucun ne fume. La discrimination du modèle est modérée (AUC de 0,735). L'association avec le comportement de type A ne se retrouve pas pour le décès coronarien à 22 ans."
       ],
       "en": [
         "What is the profile of men who develop coronary heart disease? The study covers 3,154 men aged 39 to 59 from the Western Collaborative Group Study, followed for about eight and a half years, using multiple correspondence analysis, a bootstrap-validated logistic regression and survival analysis.",
@@ -1114,13 +1225,13 @@
       "en": "NBA player performance and employment in Cameroon"
     },
     "summary": {
-      "fr": "Analyse des données appliquée aux joueurs NBA 2023-2024 et au lien entre instruction et emploi au Cameroun.",
+      "fr": "Les statistiques de jeu distinguent quatre types de joueurs, qui ne recoupent que partiellement les postes officiels ; l'emploi au Cameroun se répartit en cinq types.",
       "en": "Multivariate analysis of 2023-2024 NBA players and of the link between education and employment in Cameroon."
     },
     "description": {
       "fr": [
-        "Qu'est-ce qui structure les performances des joueurs NBA, et comment l'instruction est-elle liée à l'emploi au Cameroun ? Cette étude applique l'ACP, l'AFC, l'ACM et la classification aux statistiques de la saison NBA 2023-2024 et à l'enquête ECAM 4 de 2014.",
-        "Pour 286 joueurs, trois dimensions expriment 77,11 % de l'inertie et la classification distingue quatre types de joueurs, qui ne recoupent que partiellement les postes officiels. Au Cameroun, diplôme et secteur d'activité sont liés (V de Cramér = 0,296) et cinq types d'emploi apparaissent. L'étude montre comment résumer de grands tableaux en profils lisibles, sans établir de causes."
+        "Cette étude applique les méthodes d'analyse des données à deux bases : les statistiques de la saison NBA 2023-2024 et la quatrième Enquête camerounaise auprès des ménages (ECAM 4, 2014). Elle utilise l'analyse en composantes principales (ACP), l'analyse factorielle des correspondances (AFC), l'analyse des correspondances multiples (ACM) et la classification.",
+        "Pour 286 joueurs, trois dimensions expriment 77,11 % de l'inertie : le volume offensif, l'opposition entre jeu extérieur et jeu intérieur, et l'activité défensive associée à la création. La classification distingue quatre types de joueurs. Au Cameroun, le diplôme et le secteur d'activité présentent une liaison d'intensité moyenne (V de Cramér de 0,296), qui diffère entre milieu rural et milieu urbain. Cinq types d'emploi se dégagent, des agriculteurs à leur compte aux salariés du secteur formel."
       ],
       "en": [
         "What structures the performance of NBA players, and how is education linked to employment in Cameroon? This study applies PCA, CA, MCA and clustering to statistics for the 2023-2024 NBA season and to the 2014 ECAM 4 household survey.",
@@ -1165,17 +1276,17 @@
     "id": "uganda-gold-market",
     "type": "academic",
     "title": {
-      "fr": "La structure du marché de l'or en Ouganda",
+      "fr": "Structure du marché de l'or en Ouganda",
       "en": "The structure of the gold market in Uganda"
     },
     "summary": {
-      "fr": "Analyse de la filière aurifère ougandaise avec les modèles de concurrence imparfaite.",
+      "fr": "Une extraction artisanale atomisée fait face à un raffinage concentré, qui capte la plus grande part de la rente.",
       "en": "Analysis of Uganda's gold value chain with models of imperfect competition."
     },
     "description": {
       "fr": [
-        "Comment le pouvoir de marché se répartit-il dans la filière aurifère de l'Ouganda ? L'étude mobilise les outils de l'économie industrielle, en particulier les modèles de concurrence imparfaite.",
-        "Elle décrit une forte dissymétrie : une extraction artisanale très atomisée, proche de la concurrence parfaite, face à un raffinage en oligopole concentré qui exerce aussi un pouvoir d'achat de type oligopsone et capte la rente. Elle en tire des recommandations institutionnelles et industrielles."
+        "Cette étude analyse la filière aurifère de l'Ouganda à l'aide des modèles de concurrence imparfaite de l'économie industrielle.",
+        "La filière est fortement dissymétrique. En amont, les mineurs artisanaux, nombreux et substituables, sont preneurs de prix, une situation proche de la concurrence parfaite. En aval, les raffineries forment un oligopole concentré qui exerce aussi un pouvoir d'achat de type oligopsone et capte la rente aurifère. Le rapport en tire des recommandations institutionnelles et industrielles pour une répartition plus efficiente de la valeur."
       ],
       "en": [
         "How is market power distributed along Uganda's gold value chain? The study uses the tools of industrial economics, in particular models of imperfect competition.",
@@ -1220,13 +1331,13 @@
       "en": "Spatial disparities in education and employment in Cameroon"
     },
     "summary": {
-      "fr": "Analyse spatiale des inégalités d'éducation et d'emploi entre les départements du Cameroun.",
+      "fr": "Les inégalités d'éducation et d'emploi présentent une structure spatiale significative mais faible entre les départements du Cameroun.",
       "en": "Spatial analysis of education and employment inequalities across Cameroon's divisions."
     },
     "description": {
       "fr": [
-        "Les inégalités d'éducation et d'emploi au Cameroun ont-elles une organisation spatiale ? L'article les étudie à l'échelle des départements avec l'indice de Gini spatial, les statistiques de Moran et les indicateurs locaux d'association spatiale (LISA).",
-        "Elles présentent une structuration territoriale significative, faible et non aléatoire. La scolarisation est associée négativement à l'informalité et au travail des enfants, avec des relations qui varient fortement d'un territoire à l'autre."
+        "Cet article analyse la structure spatiale des inégalités d'éducation et d'emploi à l'échelle des départements du Cameroun. Il porte sur des indicateurs de scolarisation, d'achèvement du primaire et de parité, ainsi que sur l'informalité, le travail des enfants et les salaires. Il mobilise l'indice de Gini spatial, les statistiques de Moran et les indicateurs locaux d'association spatiale (LISA), dans leurs versions univariée et bivariée.",
+        "Les inégalités sont faibles mais structurées dans l'espace, avec des groupes de départements voisins qui cumulent des niveaux élevés ou faibles. La scolarisation est associée négativement à l'informalité et au travail des enfants. L'intensité de ces relations varie fortement selon les territoires, ce qui plaide pour un ciblage spatial des politiques d'éducation et d'emploi."
       ],
       "en": [
         "Do education and employment inequalities in Cameroon have a spatial structure? The article studies them at division level with the spatial Gini index, Moran statistics and local indicators of spatial association (LISA).",
@@ -1266,17 +1377,17 @@
     "id": "cameroon-public-investment-satisfaction",
     "type": "research",
     "title": {
-      "fr": "Satisfaction des ménages face aux projets d'investissement public au Cameroun",
+      "fr": "Satisfaction des ménages à l'égard des projets d'investissement public au Cameroun",
       "en": "Household satisfaction with public investment projects in Cameroon"
     },
     "summary": {
-      "fr": "Facteurs associés à la satisfaction des bénéficiaires des projets du budget d'investissement public.",
+      "fr": "50,8 % des ménages interrogés sont satisfaits ; la qualité perçue des infrastructures est le facteur le plus fortement associé à la satisfaction.",
       "en": "Factors associated with beneficiaries' satisfaction with public investment budget projects."
     },
     "description": {
       "fr": [
-        "Qu'est-ce qui est associé à la satisfaction des ménages bénéficiaires des projets financés par le budget d'investissement public ? Ce rapport de stage au MINEPAT exploite l'enquête d'évaluation de l'appréciation à la base des budgets d'investissement public de 2018 et 2019.",
-        "50,8 % des ménages interrogés se déclarent satisfaits. La satisfaction dépend surtout des caractéristiques des projets : la qualité perçue des infrastructures est le facteur le plus fortement associé, devant la fréquence d'utilisation."
+        "Ce rapport de stage, réalisé au ministère de l'Économie, de la Planification et de l'Aménagement du territoire (MINEPAT), identifie les facteurs associés à la satisfaction des ménages bénéficiaires de projets financés par le budget d'investissement public. Il exploite l'enquête d'évaluation de l'appréciation à la base des budgets de 2018 et 2019, au moyen de statistiques univariées, du test d'indépendance du khi-deux et du V de Cramér.",
+        "50,8 % des ménages interrogés se déclarent satisfaits. La satisfaction dépend davantage des caractéristiques des projets que du profil des bénéficiaires. La qualité perçue des infrastructures est le facteur le plus fortement associé, devant la fréquence d'utilisation, le lieu d'implantation, le degré d'implication des populations et l'adéquation du projet aux besoins."
       ],
       "en": [
         "What is associated with the satisfaction of households benefiting from projects funded by Cameroon's public investment budget? This MINEPAT internship report uses the 2018 and 2019 grassroots appraisal survey of public investment budgets.",
@@ -1320,13 +1431,13 @@
       "en": "Spatially structured ascertainment bias in reported COVID-19 incidence"
     },
     "summary": {
-      "fr": "Les comparaisons entre pays des cas de Covid-19 déclarés reflètent-elles la capacité de détection ?",
+      "fr": "L'association entre PIB par habitant et Covid-19 change de signe selon que l'on considère les cas déclarés ou la surmortalité.",
       "en": "Do cross-country patterns in reported COVID-19 cases reflect uneven detection?"
     },
     "description": {
       "fr": [
-        "Les différences entre pays dans les cas de Covid-19 déclarés décrivent-elles l'épidémie ou aussi la capacité inégale à l'observer ? L'article estime un modèle de Durbin spatial sur 154 pays, de janvier 2020 à septembre 2022, pour les cas déclarés, les décès déclarés et la surmortalité modélisée.",
-        "Le coefficient du PIB par habitant diffère de 0,71 entre les cas déclarés et la surmortalité (p = 0,002). L'effort de dépistage est spatialement regroupé (I de Moran de 0,453). La surmortalité est modélisée pour la plupart des pays et les associations ne sont pas causales."
+        "Les cas de Covid-19 déclarés dépendent de l'effort de dépistage. Cet article examine si cet effort est regroupé dans l'espace et si les associations estimées diffèrent entre les indicateurs qui en dépendent fortement et ceux qui en dépendent moins. Un même modèle de Durbin spatial est estimé sur 154 pays, de janvier 2020 à septembre 2022, pour les cas déclarés, les décès déclarés et la surmortalité modélisée, avec sept définitions du voisinage.",
+        "L'effort de dépistage est regroupé dans l'espace (indice de Moran de 0,453). Le coefficient standardisé du PIB par habitant diffère de 0,71 entre les cas déclarés et la surmortalité (p = 0,002), et cette différence est significative pour six des sept définitions du voisinage. Le coefficient est négatif pour la surmortalité ; il est positif pour les cas déclarés, mais rarement significatif. La surmortalité est elle-même issue d'un modèle pour la plupart des pays, ce qui constitue la principale limite de l'étude."
       ],
       "en": [
         "Do cross-country differences in reported COVID-19 cases describe the epidemic, or also the uneven capacity to observe it? The article estimates a spatial Durbin model on 154 countries, from January 2020 to September 2022, for reported cases, reported deaths and modelled excess mortality.",
