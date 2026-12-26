@@ -1211,5 +1211,154 @@
     },
     "cover": null,
     "status": "finished"
+  },
+  {
+    "id": "cameroon-education-employment-inequalities",
+    "type": "research",
+    "title": {
+      "fr": "Disparités et inégalités spatiales d'éducation et d'emploi au Cameroun",
+      "en": "Spatial disparities in education and employment in Cameroon"
+    },
+    "summary": {
+      "fr": "Analyse spatiale des inégalités d'éducation et d'emploi entre les départements du Cameroun.",
+      "en": "Spatial analysis of education and employment inequalities across Cameroon's divisions."
+    },
+    "description": {
+      "fr": [
+        "Les inégalités d'éducation et d'emploi au Cameroun ont-elles une organisation spatiale ? L'article les étudie à l'échelle des départements avec l'indice de Gini spatial, les statistiques de Moran et les indicateurs locaux d'association spatiale (LISA).",
+        "Elles présentent une structuration territoriale significative, faible et non aléatoire. La scolarisation est associée négativement à l'informalité et au travail des enfants, avec des relations qui varient fortement d'un territoire à l'autre."
+      ],
+      "en": [
+        "Do education and employment inequalities in Cameroon have a spatial structure? The article studies them at division level with the spatial Gini index, Moran statistics and local indicators of spatial association (LISA).",
+        "They show a significant, weak and non-random territorial structure. Schooling is negatively associated with informality and child labour, with relationships that vary strongly from one area to another."
+      ]
+    },
+    "methods": [
+      "Spatial Gini",
+      "Moran's I",
+      "LISA"
+    ],
+    "tools": [],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur de l'article.",
+      "en": "Author of the article."
+    },
+    "languages": {
+      "report": [
+        "fr"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/cameroon-education-employment-inequalities",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/cameroon-education-employment-inequalities/blob/main/Article_FR.pdf",
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "cameroon-public-investment-satisfaction",
+    "type": "research",
+    "title": {
+      "fr": "Satisfaction des ménages face aux projets d'investissement public au Cameroun",
+      "en": "Household satisfaction with public investment projects in Cameroon"
+    },
+    "summary": {
+      "fr": "Facteurs associés à la satisfaction des bénéficiaires des projets du budget d'investissement public.",
+      "en": "Factors associated with beneficiaries' satisfaction with public investment budget projects."
+    },
+    "description": {
+      "fr": [
+        "Qu'est-ce qui est associé à la satisfaction des ménages bénéficiaires des projets financés par le budget d'investissement public ? Ce rapport de stage au MINEPAT exploite l'enquête d'évaluation de l'appréciation à la base des budgets d'investissement public de 2018 et 2019.",
+        "50,8 % des ménages interrogés se déclarent satisfaits. La satisfaction dépend surtout des caractéristiques des projets : la qualité perçue des infrastructures est le facteur le plus fortement associé, devant la fréquence d'utilisation."
+      ],
+      "en": [
+        "What is associated with the satisfaction of households benefiting from projects funded by Cameroon's public investment budget? This MINEPAT internship report uses the 2018 and 2019 grassroots appraisal survey of public investment budgets.",
+        "50.8% of surveyed households say they are satisfied. Satisfaction depends mostly on project characteristics: perceived infrastructure quality is the most strongly associated factor, ahead of frequency of use."
+      ]
+    },
+    "methods": [
+      "Bivariate analysis",
+      "Chi-square test",
+      "Cramér's V"
+    ],
+    "tools": [],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur du rapport de stage (MINEPAT, juillet à septembre 2024).",
+      "en": "Author of the internship report (MINEPAT, July to September 2024)."
+    },
+    "languages": {
+      "report": [
+        "fr"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/cameroon-public-investment-satisfaction",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/cameroon-public-investment-satisfaction/blob/main/Rapport_stage_FR.pdf",
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "covid19-ascertainment-bias",
+    "type": "research",
+    "title": {
+      "fr": "Biais de détection spatialement structuré dans l'incidence déclarée du Covid-19",
+      "en": "Spatially structured ascertainment bias in reported COVID-19 incidence"
+    },
+    "summary": {
+      "fr": "Les comparaisons entre pays des cas de Covid-19 déclarés reflètent-elles la capacité de détection ?",
+      "en": "Do cross-country patterns in reported COVID-19 cases reflect uneven detection?"
+    },
+    "description": {
+      "fr": [
+        "Les différences entre pays dans les cas de Covid-19 déclarés décrivent-elles l'épidémie ou aussi la capacité inégale à l'observer ? L'article estime un modèle de Durbin spatial sur 154 pays, de janvier 2020 à septembre 2022, pour les cas déclarés, les décès déclarés et la surmortalité modélisée.",
+        "Le coefficient du PIB par habitant diffère de 0,71 entre les cas déclarés et la surmortalité (p = 0,002). L'effort de dépistage est spatialement regroupé (I de Moran de 0,453). La surmortalité est modélisée pour la plupart des pays et les associations ne sont pas causales."
+      ],
+      "en": [
+        "Do cross-country differences in reported COVID-19 cases describe the epidemic, or also the uneven capacity to observe it? The article estimates a spatial Durbin model on 154 countries, from January 2020 to September 2022, for reported cases, reported deaths and modelled excess mortality.",
+        "The GDP per capita coefficient differs by 0.71 between reported cases and excess mortality (p = 0.002). Testing effort is spatially clustered (Moran's I of 0.453). Excess mortality is modelled for most countries and the associations are not causal."
+      ]
+    },
+    "methods": [
+      "Spatial Durbin model",
+      "Moran's I"
+    ],
+    "tools": [],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur unique de l'article.",
+      "en": "Sole author of the article."
+    },
+    "languages": {
+      "report": [
+        "en"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/covid19-ascertainment-bias",
+      "demo": null,
+      "report_fr": null,
+      "report_en": "https://github.com/youms77/covid19-ascertainment-bias/blob/main/Article_EN.pdf"
+    },
+    "cover": null,
+    "status": "finished"
   }
 ]
