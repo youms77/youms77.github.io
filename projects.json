@@ -1,0 +1,1215 @@
+[
+  {
+    "id": "issea-data-management",
+    "type": "platform",
+    "title": {
+      "fr": "ISSEA Data Management",
+      "en": "ISSEA Data Management"
+    },
+    "summary": {
+      "fr": "Plateforme statistique sans code, des données brutes au modèle interprété.",
+      "en": "No-code statistics platform, from raw data to an interpreted model."
+    },
+    "description": {
+      "fr": [
+        "Comment aller d'un fichier brut à un modèle interprété sans programmer ? La plateforme propose le nettoyage des données, la description univariée et bivariée et trois méthodes d'analyse factorielle.",
+        "Elle offre 44 modèles de régression, de classification, de partitionnement et de familles spécialisées, avec un assistant qui commente les résultats en français ou en anglais."
+      ],
+      "en": [
+        "How can one get from a raw file to an interpreted model without programming? The platform offers data cleaning, univariate and bivariate description and three factor analysis methods.",
+        "It provides 44 models across regression, classification, clustering and specialised families, with an assistant that explains the results in French or English."
+      ]
+    },
+    "methods": [
+      "Factor analysis",
+      "Regression",
+      "Classification",
+      "Clustering"
+    ],
+    "tools": [
+      "React",
+      "FastAPI",
+      "Python"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur.",
+      "en": "Author."
+    },
+    "languages": {
+      "report": [],
+      "app": [
+        "fr",
+        "en"
+      ]
+    },
+    "links": {
+      "repo": "https://github.com/youms77/issea-data-management",
+      "demo": null,
+      "report_fr": null,
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "issea-geospatial-analytics",
+    "type": "platform",
+    "title": {
+      "fr": "ISSEA GeoSpatial Analytics",
+      "en": "ISSEA GeoSpatial Analytics"
+    },
+    "summary": {
+      "fr": "Plateforme de science des données spatiales sans code.",
+      "en": "No-code spatial data science platform."
+    },
+    "description": {
+      "fr": [
+        "Comment mener une étude spatiale complète sans écrire de code, en comprenant chaque choix méthodologique ? La plateforme enchaîne neuf modules, de l'importation au rapport.",
+        "Elle couvre la cartographie thématique, l'autocorrélation spatiale, l'économétrie spatiale et l'apprentissage automatique spatial, avec des garde-fous contre les erreurs courantes."
+      ],
+      "en": [
+        "How can a complete spatial study be run without writing code, while understanding every methodological choice? The platform chains nine modules, from import to report.",
+        "It covers thematic mapping, spatial autocorrelation, spatial econometrics and spatial machine learning, with guardrails against common mistakes."
+      ]
+    },
+    "methods": [
+      "Spatial autocorrelation",
+      "Spatial econometrics",
+      "Spatial machine learning"
+    ],
+    "tools": [
+      "React",
+      "R",
+      "plumber"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur.",
+      "en": "Author."
+    },
+    "languages": {
+      "report": [],
+      "app": [
+        "fr",
+        "en"
+      ]
+    },
+    "links": {
+      "repo": "https://github.com/youms77/issea-geospatial-analytics",
+      "demo": null,
+      "report_fr": null,
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "issea-time-series-studio",
+    "type": "platform",
+    "title": {
+      "fr": "ISSEA Time Series Studio",
+      "en": "ISSEA Time Series Studio"
+    },
+    "summary": {
+      "fr": "Plateforme guidée d'analyse et de prévision de séries temporelles.",
+      "en": "Guided platform for time series analysis and forecasting."
+    },
+    "description": {
+      "fr": [
+        "Comment apprendre à analyser une série temporelle sans sauter d'étape ? La plateforme guide l'utilisateur à travers un parcours ordonné de 9 étapes, où chaque étape s'appuie sur les conclusions des précédentes.",
+        "À chaque étape, elle résume, justifie la méthode et pose des questions, puis produit un rapport qui note aussi les limites de l'analyse."
+      ],
+      "en": [
+        "How can one learn to analyse a time series without skipping steps? The platform walks the user through an ordered 9-step journey in which each step builds on the conclusions of the earlier ones.",
+        "At every step it summarises, justifies the method and asks questions, then produces a report that also records the limits of the analysis."
+      ]
+    },
+    "methods": [
+      "Time series analysis",
+      "Forecasting"
+    ],
+    "tools": [
+      "React",
+      "R",
+      "plumber"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur.",
+      "en": "Author."
+    },
+    "languages": {
+      "report": [],
+      "app": [
+        "fr",
+        "en"
+      ]
+    },
+    "links": {
+      "repo": "https://github.com/youms77/issea-time-series-studio",
+      "demo": null,
+      "report_fr": null,
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "vocab-coach",
+    "type": "platform",
+    "title": {
+      "fr": "vocab-coach",
+      "en": "vocab-coach"
+    },
+    "summary": {
+      "fr": "Application locale pour employer réellement le vocabulaire anglais appris.",
+      "en": "Local app to actually use the English vocabulary you learn."
+    },
+    "description": {
+      "fr": [
+        "Comment passer des mots anglais qu'on reconnaît aux mots qu'on emploie ? L'application, gratuite et locale, est destinée aux apprenants francophones, qui y ajoutent les mots rencontrés dans leurs lectures et leurs cours.",
+        "Elle construit une fiche d'usage, programme des révisions espacées, fait produire des phrases et garde la trace des erreurs récurrentes."
+      ],
+      "en": [
+        "How can one move from English words one recognises to words one actually uses? This free local app is for French-speaking learners, who add the words they meet in their reading and classes.",
+        "It builds a usage sheet, schedules spaced reviews, makes the learner produce sentences and keeps track of recurring errors."
+      ]
+    },
+    "methods": [
+      "Spaced repetition"
+    ],
+    "tools": [
+      "Python",
+      "JavaScript"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur.",
+      "en": "Author."
+    },
+    "languages": {
+      "report": [],
+      "app": [
+        "fr",
+        "en"
+      ]
+    },
+    "links": {
+      "repo": "https://github.com/youms77/vocab-coach",
+      "demo": null,
+      "report_fr": null,
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "Enquete_Promo21_ISE",
+    "type": "club-session",
+    "title": {
+      "fr": "Portrait d'une promotion d'ingénieurs statisticiens économistes",
+      "en": "Portrait of a class of statistician-economists"
+    },
+    "summary": {
+      "fr": "Tableau de bord d'un questionnaire d'opinions, avec réponses libres traitées par NLP.",
+      "en": "Dashboard of an opinion survey, with open answers processed by NLP."
+    },
+    "description": {
+      "fr": [
+        "Que pensent réellement les élèves d'une promotion de leur école, de leurs camarades et de leur avenir ? Le tableau de bord exploite un questionnaire soumis à la 21e promotion des Ingénieurs Statisticiens Économistes de l'ISSEA, qui compte 36 étudiants.",
+        "Les réponses libres sont traitées par des méthodes de traitement du langage, pour lire les thèmes et les profils au-delà d'un simple tableau de synthèse."
+      ],
+      "en": [
+        "What do the students of one class really think about their school, their peers and their future? The dashboard analyses a survey submitted to the 21st class of statistician-economist engineers at ISSEA, a class of 36 students.",
+        "Open answers are processed with natural language processing, so that themes and profiles can be read beyond a simple summary table."
+      ]
+    },
+    "methods": [
+      "Natural language processing",
+      "Survey analysis"
+    ],
+    "tools": [
+      "React",
+      "TypeScript"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur.",
+      "en": "Author."
+    },
+    "languages": {
+      "report": [],
+      "app": [
+        "fr"
+      ]
+    },
+    "links": {
+      "repo": "https://github.com/youms77/Enquete_Promo21_ISE",
+      "demo": "https://youms77.github.io/Enquete_Promo21_ISE/",
+      "report_fr": null,
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "cameroon-business-climate",
+    "type": "club-session",
+    "title": {
+      "fr": "Observatoire WBES Cameroun",
+      "en": "Cameroon WBES Observatory"
+    },
+    "summary": {
+      "fr": "Lire une enquête auprès des établissements du Cameroun, de l'échantillon à la population cible.",
+      "en": "Reading a Cameroon enterprise survey, from the sample to the target population."
+    },
+    "description": {
+      "fr": [
+        "Que dit l'enquête de la Banque mondiale auprès des établissements (WBES) sur le climat des affaires au Cameroun en 2024 ? L'observatoire explique comment passer de l'échantillon à la population cible à l'aide des poids de sondage.",
+        "Les résultats portent sur les établissements du secteur privé formel couverts par l'enquête, et non sur toutes les entreprises du pays. Aucune microdonnée n'est publiée."
+      ],
+      "en": [
+        "What does the World Bank Enterprise Survey (WBES) say about the business climate in Cameroon in 2024? The observatory explains how to move from the sample to the target population using survey weights.",
+        "Results refer to formal private sector establishments covered by the survey, not to every firm in the country. No microdata are published."
+      ]
+    },
+    "methods": [
+      "Survey weighting",
+      "Estimation of proportions"
+    ],
+    "tools": [
+      "R",
+      "React"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur unique.",
+      "en": "Sole author."
+    },
+    "languages": {
+      "report": [],
+      "app": [
+        "fr"
+      ]
+    },
+    "links": {
+      "repo": "https://github.com/youms77/cameroon-business-climate",
+      "demo": "https://youms77.github.io/cameroon-business-climate/",
+      "report_fr": null,
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "cameroon-economic-outlook",
+    "type": "club-session",
+    "title": {
+      "fr": "Conjoncture Cameroun",
+      "en": "Cameroon Economic Outlook"
+    },
+    "summary": {
+      "fr": "La conjoncture camerounaise tirée des notes officielles, avec chaque chiffre rattaché à son document.",
+      "en": "Cameroon's economic situation drawn from official notes, each figure traced to its document."
+    },
+    "description": {
+      "fr": [
+        "Comment rendre lisibles les notes de conjoncture publiées en PDF sur le Cameroun ? Le projet transforme les publications de la DGB, de l'INS et de la BEAC en observations chiffrées rattachées à un document, une page et un extrait.",
+        "Le tableau de bord les présente par grands thèmes de l'analyse conjoncturelle et permet de remonter de chaque chiffre à sa source."
+      ],
+      "en": [
+        "How can economic outlook notes published as PDF files about Cameroon be made readable? The project turns publications from the DGB, the INS and the BEAC into figures tied to a document, a page and an excerpt.",
+        "The dashboard presents them by the main themes of short-term economic analysis and lets readers trace each figure back to its source."
+      ]
+    },
+    "methods": [
+      "Information extraction",
+      "Short-term economic analysis"
+    ],
+    "tools": [
+      "Python",
+      "JavaScript"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur unique.",
+      "en": "Sole author."
+    },
+    "languages": {
+      "report": [],
+      "app": [
+        "fr",
+        "en"
+      ]
+    },
+    "links": {
+      "repo": "https://github.com/youms77/cameroon-economic-outlook",
+      "demo": "https://youms77.github.io/cameroon-economic-outlook/",
+      "report_fr": null,
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "cameroon-migration",
+    "type": "club-session",
+    "title": {
+      "fr": "Les migrations en chiffres, de la planète au Cameroun",
+      "en": "Migration in figures, from the world to Cameroon"
+    },
+    "summary": {
+      "fr": "Tableau de bord hors ligne sur les migrations, de la planète au Cameroun.",
+      "en": "Offline dashboard on migration, from the world to Cameroon."
+    },
+    "description": {
+      "fr": [
+        "Comment lire et vérifier des statistiques sur les migrations ? Le tableau de bord distingue stocks, flux et taux et parcourt six questions : la planète, les études, la fuite, le Cameroun, les routes dangereuses et la fuite des cerveaux.",
+        "Les chiffres viennent d'organismes cités (ONU, UNESCO, HCR, OIM, OCDE, OMS). Chaque page propose une présentation, un planisphère et un globe."
+      ],
+      "en": [
+        "How should migration statistics be read and checked? The dashboard separates stocks, flows and rates and works through six questions: the world, studying abroad, fleeing, Cameroon, dangerous routes and the brain drain.",
+        "Figures come from cited organisations (UN, UNESCO, UNHCR, IOM, OECD, WHO). Each page offers a presentation, a flat world map and a globe."
+      ]
+    },
+    "methods": [
+      "Stocks, flows and rates",
+      "Thematic mapping"
+    ],
+    "tools": [
+      "R",
+      "JavaScript"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur unique.",
+      "en": "Sole author."
+    },
+    "languages": {
+      "report": [],
+      "app": [
+        "fr"
+      ]
+    },
+    "links": {
+      "repo": "https://github.com/youms77/cameroon-migration",
+      "demo": "https://youms77.github.io/cameroon-migration/",
+      "report_fr": null,
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "datatech-kickoff",
+    "type": "club-session",
+    "title": {
+      "fr": "Club DataTech ISSEA : séance de lancement 2026-2027",
+      "en": "ISSEA DataTech Club: 2026-2027 kickoff session"
+    },
+    "summary": {
+      "fr": "Présentation de lancement du Club DataTech de l'ISSEA pour 2026-2027.",
+      "en": "Kickoff presentation of the ISSEA DataTech Club for 2026-2027."
+    },
+    "description": {
+      "fr": [
+        "Cette présentation ouvre l'année 2026-2027 du Club DataTech de l'ISSEA, à Yaoundé. Le club veut montrer comment la data science et l'intelligence artificielle apportent des solutions numériques aux problèmes des statisticiens."
+      ],
+      "en": [
+        "This presentation opens the 2026-2027 year of the ISSEA DataTech Club in Yaoundé. The club sets out to show how data science and artificial intelligence bring digital solutions to the problems statisticians face."
+      ]
+    },
+    "methods": [],
+    "tools": [
+      "PowerPoint"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur unique.",
+      "en": "Sole author."
+    },
+    "languages": {
+      "report": [],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/datatech-kickoff",
+      "demo": null,
+      "report_fr": null,
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "global-economic-intelligence",
+    "type": "club-session",
+    "title": {
+      "fr": "Global Economic Intelligence",
+      "en": "Global Economic Intelligence"
+    },
+    "summary": {
+      "fr": "L'économie mondiale pays par pays : croissance, IA, commerce, dette, emploi, climat.",
+      "en": "The world economy country by country: growth, AI, trade, debt, work and climate."
+    },
+    "description": {
+      "fr": [
+        "Comment l'économie mondiale évolue-t-elle, pays par pays ? Ce tableau de bord couvre la croissance, l'intelligence artificielle, le commerce et l'investissement, la dette et les réserves, les prix et la monnaie, l'emploi, la pauvreté et les inégalités, la population et la santé, l'énergie et le climat.",
+        "Il permet de consulter le profil d'un pays et de comparer des pays, avec une page consacrée aux données et à la méthode."
+      ],
+      "en": [
+        "How is the world economy changing, country by country? This dashboard covers growth, artificial intelligence, trade and investment, debt and reserves, prices and money, employment, poverty and inequality, population and health, energy and climate.",
+        "Readers can open a country profile and compare countries, and a page documents the data and the method."
+      ]
+    },
+    "methods": [
+      "Data pipeline",
+      "Economic indicators"
+    ],
+    "tools": [
+      "R",
+      "JavaScript"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur unique.",
+      "en": "Sole author."
+    },
+    "languages": {
+      "report": [],
+      "app": [
+        "fr",
+        "en"
+      ]
+    },
+    "links": {
+      "repo": "https://github.com/youms77/global-economic-intelligence",
+      "demo": "https://youms77.github.io/global-economic-intelligence/",
+      "report_fr": null,
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "globe-surmortalite-covid",
+    "type": "club-session",
+    "title": {
+      "fr": "Globe de la surmortalité Covid-19",
+      "en": "Globe of Covid-19 excess mortality"
+    },
+    "summary": {
+      "fr": "Globe et planisphère interactifs de la surmortalité Covid-19.",
+      "en": "Interactive globe and world map of Covid-19 excess mortality."
+    },
+    "description": {
+      "fr": [
+        "Où la surmortalité liée au Covid-19 a-t-elle été la plus forte, et ressemble-t-elle à celle des pays voisins ? La page montre, pour 164 pays, la surmortalité estimée, son rapport aux décès déclarés et les cas déclarés.",
+        "On peut choisir la matrice de voisinage, lire l'indice de Moran global correspondant et cliquer sur un pays pour voir sa fiche. Elle sert à comprendre ce qu'est l'autocorrélation spatiale."
+      ],
+      "en": [
+        "Where was Covid-19 excess mortality highest, and does it resemble that of neighbouring countries? For 164 countries the page shows estimated excess mortality, its ratio to declared deaths and declared cases.",
+        "Users can choose the neighbourhood matrix, read the matching global Moran's I and click a country to see its profile. It is a way to understand spatial autocorrelation."
+      ]
+    },
+    "methods": [
+      "Moran's I",
+      "Spatial weights"
+    ],
+    "tools": [
+      "R",
+      "JavaScript"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur.",
+      "en": "Author."
+    },
+    "languages": {
+      "report": [],
+      "app": [
+        "fr"
+      ]
+    },
+    "links": {
+      "repo": "https://github.com/youms77/globe-surmortalite-covid",
+      "demo": "https://youms77.github.io/globe-surmortalite-covid/",
+      "report_fr": null,
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "quotes-topic-classification",
+    "type": "club-session",
+    "title": {
+      "fr": "Classification de citations par thème",
+      "en": "Classifying quotes by topic"
+    },
+    "summary": {
+      "fr": "Collecte de citations avec Selenium et classification par thème avec TF-IDF.",
+      "en": "Quotes collected with Selenium and classified by topic with TF-IDF."
+    },
+    "description": {
+      "fr": [
+        "Peut-on retrouver le thème d'une citation à partir de son texte ? Les citations sont collectées avec Selenium sur un site d'entraînement, puis représentées par TF-IDF et classées avec le Bayes naïf et la régression logistique.",
+        "Le corpus compte 100 citations et la régression logistique est le modèle retenu. L'échantillon est petit : les performances sont à lire avec prudence."
+      ],
+      "en": [
+        "Can the topic of a quote be recovered from its text? Quotes are collected with Selenium from a practice website, represented with TF-IDF and classified with naive Bayes and logistic regression.",
+        "The corpus holds 100 quotes and logistic regression is the selected model. The sample is small, so performance figures should be read with caution."
+      ]
+    },
+    "methods": [
+      "Web scraping",
+      "TF-IDF",
+      "Naive Bayes",
+      "Logistic regression"
+    ],
+    "tools": [
+      "Python",
+      "Selenium",
+      "Streamlit"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur unique.",
+      "en": "Sole author."
+    },
+    "languages": {
+      "report": [],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/quotes-topic-classification",
+      "demo": null,
+      "report_fr": null,
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "web-mining-imdb-issea",
+    "type": "club-session",
+    "title": {
+      "fr": "Critiques IMDB : thèmes et sentiment",
+      "en": "IMDB reviews: topics and sentiment"
+    },
+    "summary": {
+      "fr": "Thèmes et sentiment des critiques IMDB, avec une application Streamlit.",
+      "en": "Topics and sentiment of IMDB reviews, with a Streamlit app."
+    },
+    "description": {
+      "fr": [
+        "Quels thèmes reviennent dans les critiques favorables ou défavorables, et peut-on prédire le sentiment d'une nouvelle critique ? Le projet modélise les thèmes et classe les critiques de films IMDB, puis présente le tout dans une application Streamlit.",
+        "Le modèle retenu, un SVM linéaire calibré, atteint 92,05 % d'exactitude sur les 9 915 critiques de test, utilisées une seule fois."
+      ],
+      "en": [
+        "Which topics recur in positive and negative reviews, and can the sentiment of a new review be predicted? The project models topics and classifies IMDB film reviews, then presents everything in a Streamlit app.",
+        "The selected model, a calibrated linear SVM, reaches 92.05% accuracy on the 9,915 test reviews, used only once."
+      ]
+    },
+    "methods": [
+      "Topic modelling",
+      "NMF",
+      "Linear SVM"
+    ],
+    "tools": [
+      "Python",
+      "Streamlit"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur.",
+      "en": "Author."
+    },
+    "languages": {
+      "report": [],
+      "app": [
+        "fr"
+      ]
+    },
+    "links": {
+      "repo": "https://github.com/youms77/web-mining-imdb-issea",
+      "demo": "https://web-mining-imdb-issea.streamlit.app",
+      "report_fr": null,
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "barro-endogenous-growth",
+    "type": "academic",
+    "title": {
+      "fr": "Le modèle de croissance endogène de Barro",
+      "en": "Barro's endogenous growth model"
+    },
+    "summary": {
+      "fr": "Le modèle de Barro (1990) et le test de la relation en cloche entre taille de l'État et croissance.",
+      "en": "Barro's 1990 model and a test of the hump-shaped link between government size and growth."
+    },
+    "description": {
+      "fr": [
+        "Existe-t-il une taille de l'État qui maximise la croissance ? Le travail résout le modèle de Barro (1990), où les dépenses publiques sont productives, puis teste la relation en cloche sur une coupe transversale de pays tirée des indicateurs de la Banque mondiale, avec la croissance moyenne de 2012 à 2019.",
+        "La cloche apparaît dans les pays à haut revenu, avec un terme quadratique négatif significatif au seuil de 10 % et un point de retournement vers 16,4 % du PIB. Elle ne se matérialise pas dans les autres pays, où la relation dominante est linéaire et négative."
+      ],
+      "en": [
+        "Is there a government size that maximises growth? The work solves Barro's 1990 model, in which public spending is productive, then tests the hump-shaped relationship on a cross-section of countries built from World Bank indicators, using average growth over 2012 to 2019.",
+        "The hump appears in high-income countries, with a negative quadratic term significant at the 10% level and a turning point near 16.4% of GDP. It does not appear in other countries, where the dominant relationship is linear and negative."
+      ]
+    },
+    "methods": [
+      "Endogenous growth model",
+      "Cross-section regression",
+      "Wald test"
+    ],
+    "tools": [
+      "R",
+      "LaTeX"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Version remaniée par l'auteur d'un travail académique collectif.",
+      "en": "Revised by the author from a collective academic project."
+    },
+    "languages": {
+      "report": [
+        "fr"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/barro-endogenous-growth",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/barro-endogenous-growth/blob/main/Rapport_final_FR.pdf",
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "cameroon-agriculture-mapping",
+    "type": "academic",
+    "title": {
+      "fr": "Cartographie de la production agricole au Cameroun",
+      "en": "Mapping agricultural production in Cameroon"
+    },
+    "summary": {
+      "fr": "Cartographie avec R de la production agricole des régions du Cameroun.",
+      "en": "Mapping agricultural production across the regions of Cameroon with R."
+    },
+    "description": {
+      "fr": [
+        "Comment la production agricole se répartit-elle entre les régions du Cameroun, et quel lien avec le climat ? Ce travail de statistique exploratoire spatiale associe des données de population, de climat et de production agricole à des cartes construites avec R.",
+        "Le mil, le sorgho, le riz et le coton viennent surtout du Grand Nord ; la banane, le cacao et le manioc sont plus présents au sud ; le maïs est cultivé partout. Les données sont des estimations administratives sur dix régions : elles décrivent la répartition des cultures sans mesurer avec précision l'effet du climat."
+      ],
+      "en": [
+        "How is agricultural production spread across the regions of Cameroon, and how does it relate to climate? This exploratory spatial statistics study combines population, climate and crop production data with maps built in R.",
+        "Millet, sorghum, rice and cotton come mainly from the far northern half of the country; bananas, cocoa and cassava are more common in the south; maize is grown everywhere. The data are administrative estimates for ten regions: they describe where crops are grown without measuring the effect of climate precisely."
+      ]
+    },
+    "methods": [
+      "Thematic cartography",
+      "Exploratory spatial statistics"
+    ],
+    "tools": [
+      "R",
+      "LaTeX"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Projet académique individuel.",
+      "en": "Individual academic project."
+    },
+    "languages": {
+      "report": [
+        "fr"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/cameroon-agriculture-mapping",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/cameroon-agriculture-mapping/blob/main/Rapport_FR.pdf",
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "cameroon-food-consumption",
+    "type": "academic",
+    "title": {
+      "fr": "Production et consommation alimentaire au Cameroun",
+      "en": "Food production and consumption in Cameroon"
+    },
+    "summary": {
+      "fr": "Confrontation de la production et de la consommation alimentaires au Cameroun.",
+      "en": "Comparing food production with food consumption in Cameroon."
+    },
+    "description": {
+      "fr": [
+        "La production agricole du Cameroun couvre-t-elle la consommation alimentaire de sa population ? L'étude confronte les données de consommation de l'ECAM 5 aux données de production et calcule un taux de couverture produit par produit, sur 83 produits.",
+        "L'analyse met en évidence un déficit alimentaire important et un potentiel agricole largement sous-exploité. Elle sert à repérer les dépendances alimentaires et à discuter des politiques agricoles."
+      ],
+      "en": [
+        "Does Cameroon's agricultural output cover the food consumption of its population? The study sets consumption data from the ECAM 5 survey against production data and computes a coverage ratio product by product, for 83 products.",
+        "The analysis shows a large food deficit and an agricultural potential that remains largely untapped. It helps identify food dependencies and discuss agricultural policy."
+      ]
+    },
+    "methods": [
+      "Coverage ratio",
+      "Food balance analysis"
+    ],
+    "tools": [
+      "Python",
+      "LaTeX"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Version remaniée par l'auteur d'un travail académique collectif.",
+      "en": "Revised by the author from a collective academic project."
+    },
+    "languages": {
+      "report": [
+        "fr"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/cameroon-food-consumption",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/cameroon-food-consumption/blob/main/Rapport_final_FR.pdf",
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "cameroon-household-welfare",
+    "type": "academic",
+    "title": {
+      "fr": "Niveau de vie des ménages et travail des femmes au Cameroun",
+      "en": "Household living standards and women's work in Cameroon"
+    },
+    "summary": {
+      "fr": "Niveau de vie des ménages et travail des femmes au Cameroun par les modèles logit multinomial et Tobit.",
+      "en": "Household living standards and women's work in Cameroon with multinomial logit and Tobit models."
+    },
+    "description": {
+      "fr": [
+        "Qu'est-ce qui est associé au niveau de vie des ménages camerounais, puis au temps de travail et aux gains des femmes ? La première partie estime un logit multinomial sur l'ECAM 2 (2001), la seconde des modèles Tobit, de Cragg et de Heckman sur l'ECAM 4 (2014).",
+        "Le logit multinomial (pseudo-R2 de McFadden de 0,199) associe l'éducation et le milieu urbain à un niveau de vie plus élevé. Le Tobit est rejeté au profit du modèle de Cragg : la participation au travail et sa durée doivent se lire séparément. Ces résultats sont des associations, pas des effets causaux."
+      ],
+      "en": [
+        "What is associated with the living standards of Cameroonian households, and then with women's working time and earnings? Part one estimates a multinomial logit on ECAM 2 (2001), part two Tobit, Cragg and Heckman models on ECAM 4 (2014).",
+        "The multinomial logit (McFadden pseudo-R2 of 0.199) links education and urban residence with higher living standards. The Tobit model is rejected in favour of Cragg's: participation and hours worked have to be read separately. These results are associations, not causal effects."
+      ]
+    },
+    "methods": [
+      "Multinomial logit",
+      "Tobit",
+      "Cragg",
+      "Heckman"
+    ],
+    "tools": [
+      "R",
+      "LaTeX"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Version remaniée par l'auteur d'un travail académique collectif.",
+      "en": "Revised by the author from a collective academic project."
+    },
+    "languages": {
+      "report": [
+        "fr"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/cameroon-household-welfare",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/cameroon-household-welfare/blob/main/Rapport_final_FR.pdf",
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "cameroon-oil-production",
+    "type": "academic",
+    "title": {
+      "fr": "Prix du pétrole et production industrielle au Cameroun",
+      "en": "Oil price and industrial production in Cameroon"
+    },
+    "summary": {
+      "fr": "Effet du prix du pétrole sur la production industrielle du Cameroun, étudié par SARIMA et VAR.",
+      "en": "Effect of the oil price on Cameroon's industrial production, studied with SARIMA and VAR models."
+    },
+    "description": {
+      "fr": [
+        "Le prix du pétrole agit-il sur la production industrielle du Cameroun, à la fois producteur et consommateur de brut, et cet effet passe-t-il par les prix ou par le crédit ? La production trimestrielle de 2000 à 2021 est modélisée par un SARIMA, puis replacée de 2000 à 2020 dans un VAR à quatre variables.",
+        "Deux ans après une hausse de 10 % du baril, la production s'écarte de 0,10 % de son niveau initial (intervalle à 90 % de -0,67 à 0,92 %). Aucun effet durable ni aucune transmission par les prix ou le crédit ne sont détectés ; un effet modeste, inférieur à 2 %, ne peut toutefois pas être exclu."
+      ],
+      "en": [
+        "Does the oil price move industrial production in Cameroon, which both produces and consumes crude, and does the effect run through consumer prices or credit? Quarterly production from 2000 to 2021 is modelled with a SARIMA, then placed in a four-variable VAR over 2000 to 2020.",
+        "Two years after a 10% rise in the oil price, production is 0.10% away from its initial level (90% interval from -0.67 to 0.92%). No lasting effect and no transmission through prices or credit are detected, although a modest effect below 2% cannot be ruled out."
+      ]
+    },
+    "methods": [
+      "SARIMA",
+      "VAR",
+      "Impulse responses"
+    ],
+    "tools": [
+      "R",
+      "LaTeX"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Projet académique individuel.",
+      "en": "Individual academic project."
+    },
+    "languages": {
+      "report": [
+        "fr"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/cameroon-oil-production",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/cameroon-oil-production/blob/main/rapport_fr.pdf",
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "covid19-spatial-analysis",
+    "type": "academic",
+    "title": {
+      "fr": "Analyse spatiale de la propagation du Covid-19",
+      "en": "Spatial analysis of the spread of Covid-19"
+    },
+    "summary": {
+      "fr": "Autocorrélation spatiale et économétrie spatiale du Covid-19 dans le monde.",
+      "en": "Spatial autocorrelation and spatial econometrics of Covid-19 across the world."
+    },
+    "description": {
+      "fr": [
+        "Quels facteurs sont associés à la diffusion du Covid-19 dans le monde ? L'étude croise des données épidémiologiques, économiques et environnementales, explore l'autocorrélation spatiale puis estime des modèles d'économétrie spatiale sur 164 pays au 31 août 2022.",
+        "Un PIB par habitant supérieur de 1 % va avec une incidence déclarée supérieure d'environ 0,7 % et une mortalité déclarée supérieure de 0,3 à 0,5 %. La mortalité d'un pays ressemble aussi à celle de ses voisins. Ce sont des associations entre pays, et non des causes, fondées sur des chiffres déclarés."
+      ],
+      "en": [
+        "Which factors are associated with the spread of Covid-19 across the world? The study combines epidemiological, economic and environmental data, explores spatial autocorrelation and then estimates spatial econometric models on 164 countries at 31 August 2022.",
+        "A GDP per head 1% higher goes with a declared incidence about 0.7% higher and a declared mortality 0.3 to 0.5% higher. A country's mortality also resembles that of its neighbours. These are associations between countries, not causes, based on declared figures."
+      ]
+    },
+    "methods": [
+      "Exploratory spatial data analysis",
+      "Moran's I",
+      "Spatial econometrics"
+    ],
+    "tools": [
+      "R",
+      "LaTeX"
+    ],
+    "date": "2025",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Projet académique individuel.",
+      "en": "Individual academic project."
+    },
+    "languages": {
+      "report": [
+        "en"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/covid19-spatial-analysis",
+      "demo": null,
+      "report_fr": null,
+      "report_en": "https://github.com/youms77/covid19-spatial-analysis/blob/main/rapport_covid19_EN.pdf"
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "guinea-bissau-poverty-inequality",
+    "type": "academic",
+    "title": {
+      "fr": "Pauvreté et inégalités en Guinée-Bissau",
+      "en": "Poverty and inequality in Guinea-Bissau"
+    },
+    "summary": {
+      "fr": "Profil de pauvreté monétaire et multidimensionnelle en Guinée-Bissau à partir de l'EHCVM 2018.",
+      "en": "Monetary and multidimensional poverty profile of Guinea-Bissau from the 2018 EHCVM survey."
+    },
+    "description": {
+      "fr": [
+        "Qui est pauvre en Guinée-Bissau, et la pauvreté monétaire suffit-elle à le dire ? L'étude exploite l'EHCVM 2018 (5 351 ménages) avec les inégalités de consommation, les indices de Foster-Greer-Thorbecke et la méthode d'Alkire-Foster.",
+        "En 2018, 47,8 % de la population vit sous le seuil national de pauvreté et l'indice de Gini est de 0,316. Parmi les personnes non pauvres au sens monétaire, 79,8 % restent pauvres au sens multidimensionnel : la lutte contre la pauvreté doit aussi viser l'accès aux services et aux infrastructures de base."
+      ],
+      "en": [
+        "Who is poor in Guinea-Bissau, and is monetary poverty enough to tell? The study uses the 2018 EHCVM survey (5,351 households) with consumption inequality, Foster-Greer-Thorbecke indices and the Alkire-Foster method.",
+        "In 2018, 47.8% of the population lived below the national poverty line and the Gini index was 0.316. Among people who are not monetary poor, 79.8% remain multidimensionally poor, so fighting poverty also means improving access to basic services and infrastructure."
+      ]
+    },
+    "methods": [
+      "FGT indices",
+      "Alkire-Foster",
+      "Gini index",
+      "Spatial analysis"
+    ],
+    "tools": [
+      "R",
+      "LaTeX"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Version remaniée par l'auteur d'un travail académique collectif.",
+      "en": "Revised by the author from a collective academic project."
+    },
+    "languages": {
+      "report": [
+        "fr",
+        "en"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/guinea-bissau-poverty-inequality",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/guinea-bissau-poverty-inequality/blob/main/Rapport_final_FR.pdf",
+      "report_en": "https://github.com/youms77/guinea-bissau-poverty-inequality/blob/main/Final_report_EN.pdf"
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "heart-attack-risk-profile",
+    "type": "academic",
+    "title": {
+      "fr": "Profil des personnes atteintes d'une maladie coronarienne",
+      "en": "Profile of people developing coronary heart disease"
+    },
+    "summary": {
+      "fr": "Facteurs associés à la maladie coronarienne : ACM, régression logistique et analyse de survie.",
+      "en": "Factors associated with coronary heart disease: MCA, logistic regression and survival analysis."
+    },
+    "description": {
+      "fr": [
+        "Quel est le profil des hommes qui développent une maladie coronarienne ? L'étude porte sur 3 154 hommes de 39 à 59 ans de la Western Collaborative Group Study, suivis environ 8 ans et demi, avec une analyse des correspondances multiples, une régression logistique validée par bootstrap et une analyse de survie.",
+        "Le comportement de type A, le tabagisme, le cholestérol, l'âge, l'indice de masse corporelle et la pression systolique sont associés à la maladie. Le risque moyen prédit est de 10,2 pour 100 si tous fument, contre 6,1 si personne ne fume, et la discrimination du modèle reste modérée (AUC de 0,735)."
+      ],
+      "en": [
+        "What is the profile of men who develop coronary heart disease? The study covers 3,154 men aged 39 to 59 from the Western Collaborative Group Study, followed for about eight and a half years, using multiple correspondence analysis, a bootstrap-validated logistic regression and survival analysis.",
+        "Type A behaviour, smoking, cholesterol, age, body mass index and systolic pressure are associated with the disease. The mean predicted risk is 10.2 per 100 if everyone smokes against 6.1 if nobody does, and the model discriminates moderately (AUC 0.735)."
+      ]
+    },
+    "methods": [
+      "MCA",
+      "Logistic regression",
+      "Survival analysis",
+      "Bootstrap"
+    ],
+    "tools": [
+      "R",
+      "LaTeX"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Version remaniée par l'auteur d'un travail académique collectif.",
+      "en": "Revised by the author from a collective academic project."
+    },
+    "languages": {
+      "report": [
+        "fr"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/heart-attack-risk-profile",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/heart-attack-risk-profile/blob/main/Rapport_final_FR.pdf",
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "nba-cameroon-data-analysis",
+    "type": "academic",
+    "title": {
+      "fr": "Performances des joueurs NBA et emploi au Cameroun",
+      "en": "NBA player performance and employment in Cameroon"
+    },
+    "summary": {
+      "fr": "Analyse des données appliquée aux joueurs NBA 2023-2024 et au lien entre instruction et emploi au Cameroun.",
+      "en": "Multivariate analysis of 2023-2024 NBA players and of the link between education and employment in Cameroon."
+    },
+    "description": {
+      "fr": [
+        "Qu'est-ce qui structure les performances des joueurs NBA, et comment l'instruction est-elle liée à l'emploi au Cameroun ? Cette étude applique l'ACP, l'AFC, l'ACM et la classification aux statistiques de la saison NBA 2023-2024 et à l'enquête ECAM 4 de 2014.",
+        "Pour 286 joueurs, trois dimensions expriment 77,11 % de l'inertie et la classification distingue quatre types de joueurs, qui ne recoupent que partiellement les postes officiels. Au Cameroun, diplôme et secteur d'activité sont liés (V de Cramér = 0,296) et cinq types d'emploi apparaissent. L'étude montre comment résumer de grands tableaux en profils lisibles, sans établir de causes."
+      ],
+      "en": [
+        "What structures the performance of NBA players, and how is education linked to employment in Cameroon? This study applies PCA, CA, MCA and clustering to statistics for the 2023-2024 NBA season and to the 2014 ECAM 4 household survey.",
+        "For 286 players, three dimensions carry 77.11% of the inertia and clustering finds four types of players, which only partly match the official positions. In Cameroon, diploma and sector of activity are associated (Cramér's V = 0.296) and five types of jobs emerge. The study shows how to turn large tables into readable profiles, without establishing causes."
+      ]
+    },
+    "methods": [
+      "PCA",
+      "CA",
+      "MCA",
+      "Clustering"
+    ],
+    "tools": [
+      "R",
+      "LaTeX"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Projet académique, retravaillé par l'auteur.",
+      "en": "Academic project, revised by the author."
+    },
+    "languages": {
+      "report": [
+        "fr",
+        "en"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/nba-cameroon-data-analysis",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/nba-cameroon-data-analysis/blob/main/Rapport_final_FR.pdf",
+      "report_en": "https://github.com/youms77/nba-cameroon-data-analysis/blob/main/Final_report_EN.pdf"
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "uganda-gold-market",
+    "type": "academic",
+    "title": {
+      "fr": "La structure du marché de l'or en Ouganda",
+      "en": "The structure of the gold market in Uganda"
+    },
+    "summary": {
+      "fr": "Analyse de la filière aurifère ougandaise avec les modèles de concurrence imparfaite.",
+      "en": "Analysis of Uganda's gold value chain with models of imperfect competition."
+    },
+    "description": {
+      "fr": [
+        "Comment le pouvoir de marché se répartit-il dans la filière aurifère de l'Ouganda ? L'étude mobilise les outils de l'économie industrielle, en particulier les modèles de concurrence imparfaite.",
+        "Elle décrit une forte dissymétrie : une extraction artisanale très atomisée, proche de la concurrence parfaite, face à un raffinage en oligopole concentré qui exerce aussi un pouvoir d'achat de type oligopsone et capte la rente. Elle en tire des recommandations institutionnelles et industrielles."
+      ],
+      "en": [
+        "How is market power distributed along Uganda's gold value chain? The study uses the tools of industrial economics, in particular models of imperfect competition.",
+        "It describes a strong asymmetry: highly fragmented artisanal mining, close to perfect competition, facing a concentrated refining oligopoly that also holds oligopsony power and captures the rent. It draws institutional and industrial recommendations."
+      ]
+    },
+    "methods": [
+      "Industrial organisation",
+      "Imperfect competition"
+    ],
+    "tools": [
+      "LaTeX"
+    ],
+    "date": "2025",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Version remaniée par l'auteur d'un travail académique collectif.",
+      "en": "Revised by the author from a collective academic project."
+    },
+    "languages": {
+      "report": [
+        "fr"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/uganda-gold-market",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/uganda-gold-market/blob/main/Rapport_final_FR.pdf",
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  }
+]
