@@ -792,6 +792,112 @@
     "status": "finished"
   },
   {
+    "id": "africa-sovereignty-development",
+    "type": "academic",
+    "title": {
+      "fr": "Souveraineté et développement en Afrique",
+      "en": "Sovereignty and development in Africa"
+    },
+    "summary": {
+      "fr": "L'association entre souveraineté et PIB par habitant est positive, mais trop imprécise pour être établie.",
+      "en": "The association between sovereignty and GDP per capita is positive, but too imprecise to be established."
+    },
+    "description": {
+      "fr": [
+        "Cette étude mesure la souveraineté de 49 pays africains, de 1990 à 2022, par un indice de douze indicateurs qui combine autonomie et capacité de l'État. Elle teste son association avec le PIB par habitant dans un panel dynamique à effets fixes corrigé de son biais, après imputation multiple des valeurs manquantes.",
+        "Un indice plus élevé de 10 % est associé à un PIB par habitant plus élevé de 7,0 % à long terme, avec un intervalle allant de -6,2 % à 45,7 %. Pour l'autonomie seule, l'estimation est de 1,1 % (de -6,3 % à 12,5 %). Le signe positif se maintient dans la plupart des 49 variantes, mais les deux hypothèses restent indécises."
+      ],
+      "en": [
+        "This study measures the sovereignty of 49 African countries from 1990 to 2022 with an index of twelve indicators that combines autonomy and state capacity. It tests the association of this index with GDP per capita in a dynamic panel with fixed effects corrected for bias, after multiple imputation of the missing values.",
+        "An index 10% higher goes with a GDP per capita 7.0% higher in the long run, with an interval from -6.2% to 45.7%. For autonomy alone, the estimate is 1.1% (from -6.3% to 12.5%). The positive sign holds in most of the 49 variants, but both hypotheses remain undecided."
+      ]
+    },
+    "methods": [
+      "Dynamic panel",
+      "Composite index",
+      "Multiple imputation"
+    ],
+    "tools": [
+      "R",
+      "LaTeX"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Travail remanié par l'auteur.",
+      "en": "Work revised by the author."
+    },
+    "languages": {
+      "report": [
+        "fr",
+        "en"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/africa-sovereignty-development",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/africa-sovereignty-development/blob/main/Rapport_final_FR.pdf",
+      "report_en": "https://github.com/youms77/africa-sovereignty-development/blob/main/Final_report_EN.pdf"
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "anova-household-income",
+    "type": "academic",
+    "title": {
+      "fr": "Déterminants du revenu du foyer : analyse de la variance à trois facteurs",
+      "en": "Determinants of household income: three-way analysis of variance"
+    },
+    "summary": {
+      "fr": "La catégorie de véhicule est le facteur le plus lié au revenu, et son effet varie avec l'ancienneté dans l'emploi.",
+      "en": "Vehicle category is the factor most associated with income, and its effect varies with job tenure."
+    },
+    "description": {
+      "fr": [
+        "Cette étude applique l'analyse de la variance à trois facteurs au revenu de 6 400 foyers. Le logarithme du revenu est expliqué par la catégorie de véhicule, l'ancienneté dans l'emploi et la satisfaction au travail. L'analyse comprend l'étude des interactions, les comparaisons multiples de Tukey et l'examen des résidus.",
+        "Le modèle explique 80,9 % de la variance. L'effet de la catégorie de véhicule est le plus important (êta carré partiel de 0,574). Son interaction avec l'ancienneté est la seule significative. La satisfaction au travail n'a plus d'effet propre une fois la catégorie de véhicule prise en compte."
+      ],
+      "en": [
+        "This study applies three-way analysis of variance to the income of 6,400 households. The logarithm of income is explained by vehicle category, job tenure and job satisfaction. The analysis covers the interactions, Tukey's multiple comparisons and the residuals.",
+        "The model explains 80.9% of the variance. The effect of vehicle category is the largest (partial eta squared of 0.574). Its interaction with job tenure is the only significant one. Job satisfaction no longer has an effect of its own once vehicle category is taken into account."
+      ]
+    },
+    "methods": [
+      "Three-way ANOVA",
+      "Tukey test"
+    ],
+    "tools": [
+      "R",
+      "LaTeX"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Travail académique.",
+      "en": "Academic project."
+    },
+    "languages": {
+      "report": [
+        "fr"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/anova-household-income",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/anova-household-income/blob/main/Rapport_final_FR.pdf",
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
     "id": "barro-endogenous-growth",
     "type": "academic",
     "title": {
@@ -1109,6 +1215,59 @@
     "status": "finished"
   },
   {
+    "id": "gabon-bank-credit",
+    "type": "academic",
+    "title": {
+      "fr": "Crédit bancaire et production au Gabon",
+      "en": "Bank credit and output in Gabon"
+    },
+    "summary": {
+      "fr": "L'effet négatif du crédit sur la production obtenu avec l'hypothèse usuelle tient en grande partie à cette hypothèse.",
+      "en": "The negative effect of credit on output found under the usual assumption comes largely from that assumption."
+    },
+    "description": {
+      "fr": [
+        "Cette étude examine l'effet des hausses inattendues du crédit bancaire sur la production au Gabon, avec des données annuelles de 1980 à 2023. Dans un modèle vectoriel autorégressif structurel, l'effet du crédit au cours de l'année même, habituellement supposé nul, prend une série de valeurs plausibles, et le résultat est donné pour chacune.",
+        "Deux ans après une hausse du crédit réel d'environ 10 %, la production est plus faible de 1,4 % si cet effet est nul, plus faible de 3,3 % s'il vaut -0,2 et plus élevée de 0,7 % s'il vaut 0,2. Un test fondé sur la production de pétrole est trop faible pour départager ces valeurs. Les données ne permettent donc pas de conclure sur le signe de l'effet."
+      ],
+      "en": [
+        "This study examines the effect of unexpected rises in bank credit on output in Gabon, with annual data from 1980 to 2023. In a structural vector autoregression, the same-year effect of credit, usually assumed to be zero, is given a range of plausible values, and the result is reported for each.",
+        "Two years after a rise in real credit of about 10%, output is 1.4% lower if this effect is zero, 3.3% lower if it is -0.2 and 0.7% higher if it is 0.2. A test based on oil production is too weak to choose between these values. The data therefore support no firm conclusion on the sign of the effect."
+      ]
+    },
+    "methods": [
+      "Structural VAR",
+      "Impulse responses"
+    ],
+    "tools": [
+      "R",
+      "LaTeX"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Prolongement individuel d'un projet de groupe réalisé à l'ISSEA.",
+      "en": "Individual extension of a group project carried out at ISSEA."
+    },
+    "languages": {
+      "report": [
+        "fr",
+        "en"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/gabon-bank-credit",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/gabon-bank-credit/blob/main/Rapport_final_FR.pdf",
+      "report_en": "https://github.com/youms77/gabon-bank-credit/blob/main/Final_report_EN.pdf"
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
     "id": "guinea-bissau-poverty-inequality",
     "type": "academic",
     "title": {
@@ -1218,6 +1377,74 @@
     "status": "finished"
   },
   {
+    "id": "machine-learning-case-studies",
+    "type": "academic",
+    "title": {
+      "fr": "Études de cas en machine learning avancé",
+      "en": "Case studies in advanced machine learning"
+    },
+    "summary": {
+      "fr": "Quatre études : rentabilité des films, survie de patients, paniers d'achat et genres musicaux.",
+      "en": "Four studies: film profitability, patient survival, shopping baskets and music genres."
+    },
+    "description": {
+      "fr": [
+        "Cet ensemble de quatre notebooks applique des méthodes d'apprentissage automatique et d'analyse de survie à des données de cinéma, de santé, de commerce et de musique. Chaque étude présente les données, la méthode, les résultats et leurs limites.",
+        "Films : la moitié des films américains rapportent moins de 1,20 $ par dollar de budget. Survie : le risque de décès est multiplié par 1,90 quand la bilirubine double, et l'essai ne montre pas d'effet de la D-pénicillamine. Paniers : les règles d'association retrouvent 22,0 % des produits retirés dans une boutique de cadeaux, contre 3,6 % pour les meilleures ventes. Musique : le SVM classe correctement 55,9 % des morceaux en sept genres, contre 20,0 % pour la référence naïve."
+      ],
+      "en": [
+        "This set of four notebooks applies machine learning and survival analysis to data from cinema, health, retail and music. Each study presents the data, the method, the results and their limits.",
+        "Films: half of the American films earn less than $1.20 per dollar of budget. Survival: the risk of death is multiplied by 1.90 when bilirubin doubles, and the trial does not show an effect of D-penicillamine. Baskets: association rules find 22.0% of the products removed from the baskets of a gift shop, against 3.6% for the best sellers. Music: the SVM classifies 55.9% of the tracks correctly into seven genres, against 20.0% for the naive baseline."
+      ]
+    },
+    "features": {
+      "fr": [
+        "Rentabilité et recommandation de films (4 776 films)",
+        "Survie de patients atteints de cirrhose biliaire primitive (312 patients)",
+        "Analyse de paniers d'achat et recommandation de produits (7 501 paniers et 3 127 factures)",
+        "Classification de genres musicaux à partir de mesures du son (40 495 morceaux)"
+      ],
+      "en": [
+        "Profitability and recommendation of films (4,776 films)",
+        "Survival of patients with primary biliary cirrhosis (312 patients)",
+        "Market basket analysis and product recommendation (7,501 baskets and 3,127 invoices)",
+        "Classification of music genres from sound measurements (40,495 tracks)"
+      ]
+    },
+    "methods": [
+      "Cox",
+      "Association rules",
+      "LDA",
+      "SVM"
+    ],
+    "tools": [
+      "Python",
+      "Jupyter"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Notebooks élaborés à partir des projets de Machine Learning II de la promotion.",
+      "en": "Notebooks built from the Machine Learning II projects of the class."
+    },
+    "languages": {
+      "report": [
+        "fr"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/machine-learning-case-studies",
+      "demo": "https://youms77.github.io/machine-learning-case-studies/",
+      "report_fr": null,
+      "report_en": null
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
     "id": "nba-cameroon-data-analysis",
     "type": "academic",
     "title": {
@@ -1268,6 +1495,115 @@
       "demo": null,
       "report_fr": "https://github.com/youms77/nba-cameroon-data-analysis/blob/main/Rapport_final_FR.pdf",
       "report_en": "https://github.com/youms77/nba-cameroon-data-analysis/blob/main/Final_report_EN.pdf"
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "subscriber-inactivity",
+    "type": "academic",
+    "title": {
+      "fr": "Inactivité des abonnés d'un opérateur télécom",
+      "en": "Inactivity of a telecom operator's subscribers"
+    },
+    "summary": {
+      "fr": "En contactant les 20 % d'abonnés les plus à risque, l'opérateur atteindrait 60 % de ceux qui sont inactifs depuis plus de sept jours.",
+      "en": "By contacting the 20% of subscribers most at risk, the operator would reach 60% of those inactive for more than seven days."
+    },
+    "description": {
+      "fr": [
+        "Cette étude prédit la durée d'inactivité de 49 915 abonnés d'un opérateur de télécommunications à partir de leur comportement récent. Elle combine une segmentation des abonnés, une régression sur le nombre de jours d'inactivité et une classification en cinq niveaux.",
+        "La segmentation distingue six profils : 57 % des clients récents à usage léger sont inactifs depuis plus de sept jours, contre 6 % des utilisateurs réguliers de data et de voix. Les méthodes d'ensemble réduisent l'erreur de prévision (RMSE) de 14,7 à 12,1 jours et portent le F1 macro de la classification de 0,33 à 0,48. Sur les 9 983 abonnés de l'échantillon de test, le modèle retrouve 87 % des inactifs de trente jours et plus. La part de 60 % atteinte en contactant 20 % des abonnés tombe à 46 % lorsque les modèles s'appuient seulement sur le comportement passé."
+      ],
+      "en": [
+        "This study predicts the inactivity of 49,915 subscribers of a telecommunications operator from their recent behaviour. It combines a segmentation of the subscribers, a regression of the number of days of inactivity and a classification into five levels.",
+        "The segmentation distinguishes six profiles: 57% of the recent customers with light use have been inactive for more than seven days, against 6% of the regular users of data and voice. Ensemble methods reduce the prediction error (RMSE) from 14.7 to 12.1 days and raise the macro F1 score of the classification from 0.33 to 0.48. On the 9,983 subscribers of the test sample, the model finds 87% of those inactive for thirty days or more. The 60% share reached by contacting 20% of the subscribers falls to 46% when the models rely only on past behaviour."
+      ]
+    },
+    "methods": [
+      "Segmentation",
+      "Random forest",
+      "Stacking",
+      "CatBoost"
+    ],
+    "tools": [
+      "Python",
+      "LaTeX"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Version remaniée par l'auteur d'un travail académique collectif.",
+      "en": "Revised by the author from a collective academic project."
+    },
+    "languages": {
+      "report": [
+        "fr",
+        "en"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/subscriber-inactivity",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/subscriber-inactivity/blob/main/Rapport_final_FR.pdf",
+      "report_en": "https://github.com/youms77/subscriber-inactivity/blob/main/Final_report_EN.pdf"
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
+    "id": "survey-data-processing",
+    "type": "academic",
+    "title": {
+      "fr": "Traitement de données d'enquêtes",
+      "en": "Survey data processing"
+    },
+    "summary": {
+      "fr": "Apurement et redressement de l'enquête emploi du Cameroun (2010), puis exploitation d'une enquête auprès des étudiants de l'ISSEA.",
+      "en": "Cleaning and weighting of Cameroon's 2010 employment survey, then analysis of a survey of ISSEA students."
+    },
+    "description": {
+      "fr": [
+        "Ce projet réunit deux travaux. Le premier traite le fichier de la deuxième Enquête sur l'emploi et le secteur informel au Cameroun (EESI 2, 2010), qui compte 34 504 lignes et 350 variables : identifiants, doublons, non-réponse, incohérences, puis calage sur des informations auxiliaires. Le second exploite une enquête par sondage stratifié sur les conditions d'études à l'ISSEA en 2026.",
+        "Pour l'EESI 2, 102 copies strictes et 86 anomalies ont été traitées ; le taux de réponse des ménages atteint 97,2 %. Pour l'enquête auprès des étudiants, 41 % des quelque 440 étudiants de la formation initiale se déclarent satisfaits de leur environnement d'études, et l'accès au numérique constitue la principale insuffisance."
+      ],
+      "en": [
+        "This project brings together two pieces of work. The first processes the file of the second survey on employment and the informal sector in Cameroon (EESI 2, 2010), which has 34,504 rows and 350 variables: identifiers, duplicates, non-response, inconsistencies, then calibration on auxiliary information. The second analyses a stratified sample survey on study conditions at ISSEA in 2026.",
+        "For EESI 2, 102 exact copies and 86 anomalies were processed; the household response rate is 97.2%. For the student survey, 41% of the 440 or so students in initial training say they are satisfied with their study environment, and digital access is the main shortcoming."
+      ]
+    },
+    "methods": [
+      "Survey weighting",
+      "Calibration",
+      "Imputation"
+    ],
+    "tools": [
+      "SPSS",
+      "Python"
+    ],
+    "date": "2026",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Travail académique collectif.",
+      "en": "Collective academic project."
+    },
+    "languages": {
+      "report": [
+        "fr"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/survey-data-processing",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/survey-data-processing/blob/main/Rapport_EESI2_FR.pdf",
+      "report_en": null,
+      "report_fr_2": "https://github.com/youms77/survey-data-processing/blob/main/Rapport_ECE_ISSEA_FR.pdf"
     },
     "cover": null,
     "status": "finished"
