@@ -1,5 +1,80 @@
 [
   {
+    "id": "ai-observatory",
+    "type": "platform",
+    "title": {
+      "fr": "Observatoire de l'IA",
+      "en": "AI Observatory"
+    },
+    "summary": {
+      "fr": "Site de veille hebdomadaire sur l'intelligence artificielle : actualité, notions de base, modèles et usage dans le monde.",
+      "en": "Weekly site on artificial intelligence: news, basics, models and use around the world."
+    },
+    "description": {
+      "fr": [
+        "L'Observatoire de l'IA suit l'évolution de l'intelligence artificielle semaine après semaine. Il réunit l'actualité, les notions de base réparties en douze domaines, les principaux modèles, les agents et des cartes sur l'usage de l'IA dans le monde. Chaque chiffre renvoie à sa source.",
+        "Un programme Python collecte les flux publics et élimine les doublons. Claude, un modèle d'Anthropic, rédige les textes, puis un second agent compare les chiffres, les noms et les dates aux sources. Un texte refusé n'est pas publié. Le site est disponible en français et en anglais."
+      ],
+      "en": [
+        "AI Observatory follows artificial intelligence week after week. It brings together the news, the basics in twelve fields, the main models, agents and maps of AI use around the world. Every figure links to its source.",
+        "A Python program collects public feeds and removes duplicates. Claude, a model from Anthropic, writes the texts, then a second agent checks the figures, names and dates against the sources. A rejected text is not published. The site is available in French and English."
+      ]
+    },
+    "features": {
+      "fr": [
+        "Actualité de la semaine et archives personnelles",
+        "Notions de base illustrées, en douze domaines",
+        "Comparaison des modèles et de leurs prix",
+        "Agents d'IA",
+        "Cartes et classements par pays",
+        "Quiz avec rappel des questions manquées",
+        "Sources et méthode"
+      ],
+      "en": [
+        "News of the week and personal archive",
+        "Illustrated basics in twelve fields",
+        "Comparison of models and their prices",
+        "AI agents",
+        "Maps and rankings by country",
+        "Quiz that brings back missed questions",
+        "Sources and method"
+      ]
+    },
+    "methods": [
+      "Automated data collection",
+      "Source verification by AI agent"
+    ],
+    "tools": [
+      "Python",
+      "JavaScript",
+      "Claude Code",
+      "GitHub Actions"
+    ],
+    "date": "2027",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur unique.",
+      "en": "Sole author."
+    },
+    "languages": {
+      "report": [],
+      "app": [
+        "fr",
+        "en"
+      ]
+    },
+    "links": {
+      "repo": "https://github.com/youms77/ai-observatory",
+      "demo": "https://youms77.github.io/ai-observatory/",
+      "report_fr": null,
+      "report_en": null
+    },
+    "cover": null,
+    "status": "ongoing"
+  },
+  {
     "id": "issea-data-management",
     "type": "platform",
     "title": {
