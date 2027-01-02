@@ -921,6 +921,62 @@
     "status": "finished"
   },
   {
+    "id": "african-trade-agreements",
+    "type": "academic",
+    "title": {
+      "fr": "Accords commerciaux et commerce entre pays africains",
+      "en": "Trade agreements and trade between African countries"
+    },
+    "summary": {
+      "fr": "Entre 1995 et 2021, les accords du COMESA, de l'EAC et de la SADC n'ont pas entraîné de hausse mesurable du commerce total entre leurs membres.",
+      "en": "Between 1995 and 2021, the COMESA, EAC and SADC agreements did not measurably increase total trade between their members."
+    },
+    "description": {
+      "fr": [
+        "Cette étude mesure l'effet des accords commerciaux du COMESA, de l'EAC et de la SADC sur le commerce entre leurs membres. Un modèle de gravité, estimé sur les exportations entre 223 territoires de 1995 à 2021, compare le commerce de chaque couple de pays avant et après l'application d'un accord par les deux pays. Les dates d'entrée sont établies pays par pays, à partir de documents officiels et d'études publiées.",
+        "Aucun des trois accords n'a entraîné de hausse mesurable du commerce total entre membres. L'effet estimé du COMESA est de +6 %, avec un intervalle de confiance à 95 % de -19 % à +39 %, et celui de la SADC n'est pas significatif. Le commerce entre membres de l'EAC est inférieur de 33 % au niveau prédit par le modèle, mais près de la moitié des blocs fictifs de pays africains donnent une estimation au moins aussi forte : cet écart n'est donc pas attribué à l'union douanière. Dans le COMESA, le commerce des produits manufacturés a augmenté de 36 %, un résultat qui reste à confirmer. Les données ne permettent pas de classer les trois accords."
+      ],
+      "en": [
+        "This study measures the effect of the COMESA, EAC and SADC trade agreements on trade between their members. A gravity model, estimated on exports between 223 territories from 1995 to 2021, compares the trade of each pair of countries before and after both apply an agreement. Entry dates are established country by country from official documents and published studies.",
+        "None of the three agreements measurably increased total trade between members. The estimated effect of COMESA is +6%, with a 95% confidence interval from -19% to +39%, and that of SADC is not significant. Trade between EAC members is 33% below the level predicted by the model, but nearly half of the fictitious blocs of African countries give an estimate at least as large, so this gap is not attributed to the customs union. In COMESA, trade in manufactures rose by 36%, a result that remains to be confirmed. The data do not allow the three agreements to be ranked."
+      ]
+    },
+    "methods": [
+      "Structural gravity model",
+      "PPML",
+      "Event study",
+      "Placebo test"
+    ],
+    "tools": [
+      "R",
+      "Python",
+      "LaTeX"
+    ],
+    "date": "2027",
+    "authors": [
+      "YOUMBI BILLONG Joël"
+    ],
+    "role": {
+      "fr": "Auteur.",
+      "en": "Author."
+    },
+    "languages": {
+      "report": [
+        "fr",
+        "en"
+      ],
+      "app": []
+    },
+    "links": {
+      "repo": "https://github.com/youms77/african-trade-agreements",
+      "demo": null,
+      "report_fr": "https://github.com/youms77/african-trade-agreements/blob/main/Rapport_final_FR.pdf",
+      "report_en": "https://github.com/youms77/african-trade-agreements/blob/main/Final_report_EN.pdf"
+    },
+    "cover": null,
+    "status": "finished"
+  },
+  {
     "id": "anova-household-income",
     "type": "academic",
     "title": {
